@@ -1,0 +1,213 @@
+[
+  {
+    "id": "discourse:forum.ghost.org:64345",
+    "source": "discourse",
+    "channel": "forum.ghost.org",
+    "group": "automation",
+    "title": "Native Dynamic Pricing Page with Monthly/Yearly Toggle",
+    "text": "It would be great to have a native way to create a dedicated pricing page in Ghost, with a simple toggle that lets visitors switch between monthly and yearly membership plans. When switching between billing options, the displayed prices and corresponding signup/checkout links would update automatically. This would make it much easier for publishers to present their membership tiers, communicate the savings associated with annual subscriptions, and offer a seamless sign-up experience without relying on custom code or third-party solutions. Ideally, this should integrate directly with Ghost’s existing membership and subscription features, while allowing publishers to customise the layout and appearance of their pricing page. 2 posts - 2 participants Read full topic",
+    "url": "https://forum.ghost.org/t/native-dynamic-pricing-page-with-monthly-yearly-toggle/64345",
+    "created_utc": 1795879349,
+    "score": 1,
+    "comments": 1,
+    "author": "ROY",
+    "signals": {
+      "combo": false,
+      "money": 2,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.5,
+      "multiplier": 1.1,
+      "score": 7.15,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [],
+      "cash_matched": []
+    },
+    "triage_reason": "Publishers need a native way to create dynamic pricing pages.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.home-assistant.io:1037129",
+    "source": "discourse",
+    "channel": "community.home-assistant.io",
+    "group": "automation",
+    "title": "WTH doesn't Home Assistant base its naming standard on time-tested URI (URL + URN), Surrogate Key, and Party/Role patterns?",
+    "text": "TL;DR The Pain: Replacing a dead smart bulb, reusing a seasonal smart plug, or viewing entities outside an Area card still forces entity_id surgery or loses context because 2026.11 fuses physical hardware with its household job and strips names down to relative path fragments. The Fix: Build on time-tested URI ( URL + URN ) , Surrogate Key ( UUID ) , and Party/Role patterns to separate Physical Assets ( lifx_a19_01 ) from Household Roles ( light.family_room_drum_table_light ). The Payoff: Zero extra steps for beginners, 1-click hardware swaps across any protocol, unbroken room moves and renames, clean entity_id YAML with zero exposed UUIDs, and 100% backwards compatibility. Introduction: Naming Is Already a Solved Problem Resource naming and identity management do not need to be reinvented through trial and error—in distributed systems and enterprise data architecture, naming is largely a solved problem . Decades of engineering have produced time-tested patterns designed specifically to work together across hierarchies, renames, cross-system lookups, and hardware lifecycles: URIs, URLs, and URNs (RFC 3986): Establishes why structured URIs are essential at scale, uniting hierarchical location paths ( URLs ) and location-independent canonical names ( URNs ) under a single framework. Database Surrogate Keys ( UUID s): Decouples internal foreign-key integrity from human-readable strings so renaming an item never breaks references. The Party / Role Data Pattern: Separates a physical Party (Asset) from the functional Role it performs at any given moment. Home Assistant genuinely needs structured URIs—going back to unstructured free-text labels is not the answer as smart homes grow. The controversy raging over 2026.11 exists because the update implemented only one piece of RFC 3986 (URL-style relative path segments across floors, areas, devices, child devices, and entities) while phasing out context-complete names and leaving physical hardware fused with household roles. There is no perfect naming solution —real-world homes will always involve edge cases and trade-offs. Even so, building a cohesive standard on these time-tested foundations rather than ad-hoc string rules will resolve the vast majority of frustrations currently dividing users and developers. The “What the Heck?!” Moments 2026.11 aimed for “Name it once, Home Assistant adds the context” , but treating every name as a relative path segment on a physical device exposes four everyday frustrations: Replacing a burned-out smart bulb shouldn’t require surgery. When the LIFX bulb in our family room drum table fixture dies, I want to screw in a spare bulb—even from a different protocol like Matter or Zigbee—and tell Home Assistant, “This bulb now fills that socket.” Instead, I have to delete or rename the dead entity and manually hijack its old entity_id string so dashboards, scenes, and wall switches keep working—mixing the old bulb’s Wi-Fi and firmware history with the new hardware. Moving or repurposing a smart plug creates a naming identity crisis. A smart plug labeled smart_plug_01 runs holiday tree lights in December and a fan in July. Under 2026.11’s composed labels, either dashboards concatenate hardware and load names awkwardly, or I have to keep renaming the physical device—breaking 1:1 naming parity with my router, DNS client list, and vendor app. Renaming or moving devices still breaks references—or leaves stale room names behind. Since 2026.8, newly generated entity_id slugs embed the Area name by default. Move a device to a new room and its entity_id either lies about where it lives or breaks automations, scripts, and dashboards if regenerated. Names lose context the moment they leave an Area or Device page. Storing bare leaf labels like \"Power\" or \"Temperature\" works inside a single Device settings screen where the header supplies the parent context. Once that entity appears in an overview list, a notification, an external log, or a template—where friendly_name",
+    "url": "https://community.home-assistant.io/t/wth-doesnt-home-assistant-base-its-naming-standard-on-time-tested-uri-url-urn-surrogate-key-and-party-role-patterns/1037129",
+    "created_utc": 1795894283,
+    "score": 9,
+    "comments": 5,
+    "author": "michaelwacey",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 2.9,
+      "multiplier": 1.1,
+      "score": 6.49,
+      "money_matched": [],
+      "pain_matched": [
+        "broken",
+        "manually"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Home Assistant naming and entity ID management causes setup pain.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.home-assistant.io:1037123",
+    "source": "discourse",
+    "channel": "community.home-assistant.io",
+    "group": "automation",
+    "title": "WTH - Implement secure RCS messaging whilst rebuilding notifications",
+    "text": "Implement secure RCS messaging whilst rebuilding notifications from scratch. At the present, one must subscribe to a third party paid service for SMS notifications, purchase a phone number and use google services. The integrations listed under notifications (Twilio, Vonage, message_bird) are almost all legacy integrations, and not viable. Providing secure RCS notifications is particularly timely as both android and apple now provide cross-platform secure RCS messaging. Perhaps a knowledgeable developer could comment on the feasibility of implementing secure RCS notifications. If necessary Nabu Casa could host secure RCS messaging as part of their subscription service. 3 posts - 3 participants Read full topic",
+    "url": "https://community.home-assistant.io/t/wth-implement-secure-rcs-messaging-whilst-rebuilding-notifications/1037123",
+    "created_utc": 1795890664,
+    "score": 2,
+    "comments": 2,
+    "author": "JRS_HA_1",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 1.0,
+      "multiplier": 1.1,
+      "score": 4.4,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [],
+      "cash_matched": []
+    },
+    "triage_reason": "Lack of secure native RCS messaging without paid third-party services.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.shopify.com:724391",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you stop subscription renewals automatically when a customer refunds or cancels an order?",
+    "text": "Title: How do you stop subscription renewals automatically when a customer refunds or cancels an order? Quick question for Shopify stores running subscriptions (Recharge, Appstle, Seal, or Shopify Subscriptions): When a customer requests a return, full refund, or order cancellation in Shopify, their recurring subscription contract does not automatically pause or cancel. If support forgets to cancel it manually in the subscription app, the customer gets billed again next month and often files a chargeback. How are you handling this right now? Manual SOPs, Shopify Flow workarounds, or something else? I am considering building a lightweight Shopify app ($19-$39/mo) that listens to Shopify refunds/cancellations and automatically pauses or cancels the matching subscription in Recharge/Appstle/Seal (or sends an instant Slack/email alert with a 1-click link). Would this actually solve a real headache for your store, or do you already have a clean way to handle it? And which subscription app are you using? 8 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-stop-subscription-renewals-automatically-when-a-customer-refunds-or-cancels-an-order/724391",
+    "created_utc": 1795865360,
+    "score": 12,
+    "comments": 7,
+    "author": "nordic_ecom_ops",
+    "signals": {
+      "combo": true,
+      "money": 4,
+      "cash": 2,
+      "pain": 2,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 31.2,
+      "money_matched": [
+        "/mo",
+        "subscription"
+      ],
+      "pain_matched": [
+        "manually",
+        "workaround"
+      ],
+      "cash_matched": [
+        "$19",
+        "$39"
+      ],
+      "always": true
+    },
+    "triage_reason": "Subscription contracts don't automatically cancel on order refund.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.shopify.com:724496",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Is there a way to programmatically/automatically import available items with Shopify Collective?",
+    "text": "Going through everything by hand is kind of tiresome. 4 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/is-there-a-way-to-programmatically-automatically-import-available-items-with-shopify-collective/724496",
+    "created_utc": 1795916690,
+    "score": 4,
+    "comments": 3,
+    "author": "mrmonstaman",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 1.6,
+      "multiplier": 1.2,
+      "score": 3.72,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Manual import of available items using Shopify Collective is tedious.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.shopify.com:724469",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Shop app - Customers unknowingly purchasing region-specific products",
+    "text": "We run a UK-based retro gaming store and have recently been getting quite a few orders through the Shop app from American customers who don’t realise they’re buying European PAL games that won’t work on their consoles. On our own website, we have prominent warnings about region compatibility, but none of these are shown in the Shop app. It also doesn’t seem particularly obvious to customers that they’re buying from a UK retailer. I’d be quite happy to append something like “(European PAL Version)” to our product titles in Shop, ideally only for customers outside the UK and Europe, but I can’t find a way of doing this without changing the titles on our own website. Does anyone know if there’s a way to: Customise product titles specifically for the Shop app? Change product titles in Shop based on the customer’s market? Display product-specific warnings in the Shop app? Does Shop respect market-specific changes made through Translate & Adapt? I’d rather not disable selling through Shop as it’s bringing in customers, but equally, I don’t want people spending money on international shipping only to receive something they can’t use. I imagine this is an issue for other retailers selling region-specific products too. Any help would be appreciated! 11 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/shop-app-customers-unknowingly-purchasing-region-specific-products/724469",
+    "created_utc": 1795902410,
+    "score": 3,
+    "comments": 10,
+    "author": "retroquest_dot_co",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Shop app does not show region compatibility warnings for international buyers.",
+    "pooled_on": "2026-11-29"
+  },
+  {
+    "id": "discourse:community.shopify.com:724499",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Customer Controlled Sales Channel mirror",
+    "text": "I offer a large portion of my clothing catalog as Made-To-Order. I have a bit more than a dozen base styles, but I can offer each of those in 5 lengths, 9 sizes, and dozens of color/fabric combinations. It is impossible to carry all of the variants I could make. I’ve got a fairly complicated system of Flow and App procedures that keep my site accurately listing each Variant and whether you can get it right now or if you’re ordering MTO (90-120 days for delivery). I’ve also got a Flow that shuts off MTO variants on Shop/Meta/Google, because those channels don’t respect the distinction between MTO and in-stock, and don’t have the acknowledgement requirements I’ve set up on my online store channel. What I want to do is add a customer controlled switch on my Online Store that allows a visitor to decide whether they want to see all available Variants (In-stock & MTO) or just immediately available Variants (In-Stock). The second option would basically mirror the Shop sales channel. My inclination is to build a separate sales channel (Online Store B) and have a switch that the customer can use to swap between them. Sidekick and Claude have been stymied by the concept, but it feels like all the components are there. Anyone got a solution? 4 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/customer-controlled-sales-channel-mirror/724499",
+    "created_utc": 1795919777,
+    "score": 1,
+    "comments": 3,
+    "author": "VersattaKilts",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 1.3,
+      "multiplier": 1.2,
+      "score": 1.56,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Managing complex Made-To-Order clothing variants requires cumbersome workarounds.",
+    "pooled_on": "2026-11-29"
+  }
+]

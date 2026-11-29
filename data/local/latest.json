@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1795887694,
+  "fetched_at": 1795946375,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
@@ -39,36 +39,23 @@
       "title": "Who handles your calls when you're out working?",
       "text": "For you guys running smaller crews, what do you do with calls while you're out on jobs? Let them go to voicemail and call back later, or have somebody answering?",
       "url": "https://www.lawnsite.com/threads/who-handles-your-calls-when-youre-out-working.524999/",
-      "created_utc": 1795873425,
+      "created_utc": 1795907327,
       "score": 0,
       "comments": 0,
       "author": "ken_3584"
     },
     {
-      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/do-you-guys-charge-for-inspections-before-giving-an-estimate.465711/",
+      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/how-i-keep-t-m-change-orders-from-turning-into-argument-invoices.465557/",
       "source": "rss",
       "channel": "contractortalk-biz",
       "group": "trades",
-      "title": "Do you guys charge for inspections before giving an estimate?",
-      "text": "Hey guys, Curious how everyone handles inspections before giving a quote. For smaller jobs, a quick walkthrough is usually enough. But when a homeowner complains about cold rooms, moisture, or possible insulation problems, it can take a lot more time to figure out what's actually going on. I've been looking at using a thermal camera for these inspections. It can help narrow down problem areas, but it still takes time to check everything and explain the findings to the customer. The... Do you guys charge for inspections before giving an estimate?",
-      "url": "https://www.contractortalk.com/threads/do-you-guys-charge-for-inspections-before-giving-an-estimate.465711/",
-      "created_utc": 1795733385,
+      "title": "How I keep T&M change orders from turning into argument invoices",
+      "text": "How I keep T&M change orders from turning into argument invoices Every GC I know has lost money on a \"quick\" T&M change that somehow became a fight three weeks later. Not because the work was wrong - because nobody could show what was approved, when, and at what rate. Here is the simple log I keep on every job that has any T&M. Works in any spreadsheet. One row per day of T&M work, not one row per invoice. 1. Get the rate sheet signed before the first hour. Labor rates by trade, burdened... How I keep T&M change orders from turning into argument invoices",
+      "url": "https://www.contractortalk.com/threads/how-i-keep-t-m-change-orders-from-turning-into-argument-invoices.465557/",
+      "created_utc": 1795936030,
       "score": 0,
       "comments": 0,
-      "author": "khaleety001"
-    },
-    {
-      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/ai-homemade-estimating-tools-and-process.465615/",
-      "source": "rss",
-      "channel": "contractortalk-biz",
-      "group": "trades",
-      "title": "AI homemade estimating tools and process",
-      "text": "Anyone here built their own etimating tools and process for selling and estimating renovation work? Ive been playing with and using a few tools ive built for sales and estimating processes within my firm. Looking for others having done something similar and or another resource. -Jeremy Florida Leisure Pool & Spa www.FloridaPoolSpa.com",
-      "url": "https://www.contractortalk.com/threads/ai-homemade-estimating-tools-and-process.465615/",
-      "created_utc": 1795717109,
-      "score": 0,
-      "comments": 0,
-      "author": "hinejs"
+      "author": "cmgnspire"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1795946375,
+  "fetched_at": 1796040590,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
@@ -32,6 +32,19 @@
       "author": "chsnun"
     },
     {
+      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/for-those-that-use-jobber-what-are-your-likes-and-dislikes.525221/",
+      "source": "rss",
+      "channel": "lawnsite-bizops",
+      "group": "trades",
+      "title": "For those that use Jobber, what are your likes and dislikes",
+      "text": "After going back and forth with hand written filled out sheets for lawn cutting crews our bookkeeper said to look into Jobber to streamline the process, lessen mistakes trying to decipher illegible handwriting and get invoice review times under control. We spoke to a rep on friday and of course everything LOOKED fine but wanted to get opinions from those that use it, tried to use it, love it, hate it, or list what your experience was while implementing it. How was the onboarding process and... For those that use Jobber, what are your likes and dislikes",
+      "url": "https://www.lawnsite.com/threads/for-those-that-use-jobber-what-are-your-likes-and-dislikes.525221/",
+      "created_utc": 1796007387,
+      "score": 0,
+      "comments": 0,
+      "author": "Ocutter73"
+    },
+    {
       "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/who-handles-your-calls-when-youre-out-working.524999/",
       "source": "rss",
       "channel": "lawnsite-bizops",
@@ -45,17 +58,17 @@
       "author": "ken_3584"
     },
     {
-      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/how-i-keep-t-m-change-orders-from-turning-into-argument-invoices.465557/",
+      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/do-you-guys-charge-for-inspections-before-giving-an-estimate.465711/",
       "source": "rss",
       "channel": "contractortalk-biz",
       "group": "trades",
-      "title": "How I keep T&M change orders from turning into argument invoices",
-      "text": "How I keep T&M change orders from turning into argument invoices Every GC I know has lost money on a \"quick\" T&M change that somehow became a fight three weeks later. Not because the work was wrong - because nobody could show what was approved, when, and at what rate. Here is the simple log I keep on every job that has any T&M. Works in any spreadsheet. One row per day of T&M work, not one row per invoice. 1. Get the rate sheet signed before the first hour. Labor rates by trade, burdened... How I keep T&M change orders from turning into argument invoices",
-      "url": "https://www.contractortalk.com/threads/how-i-keep-t-m-change-orders-from-turning-into-argument-invoices.465557/",
-      "created_utc": 1795936030,
+      "title": "Do you guys charge for inspections before giving an estimate?",
+      "text": "Hey guys, Curious how everyone handles inspections before giving a quote. For smaller jobs, a quick walkthrough is usually enough. But when a homeowner complains about cold rooms, moisture, or possible insulation problems, it can take a lot more time to figure out what's actually going on. I've been looking at using a thermal camera for these inspections. It can help narrow down problem areas, but it still takes time to check everything and explain the findings to the customer. The... Do you guys charge for inspections before giving an estimate?",
+      "url": "https://www.contractortalk.com/threads/do-you-guys-charge-for-inspections-before-giving-an-estimate.465711/",
+      "created_utc": 1796004521,
       "score": 0,
       "comments": 0,
-      "author": "cmgnspire"
+      "author": "khaleety001"
     }
   ]
 }

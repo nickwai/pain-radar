@@ -1,0 +1,31 @@
+[
+  {
+    "id": "discourse:community.n8n.io:332530",
+    "source": "discourse",
+    "channel": "community.n8n.io",
+    "group": "automation",
+    "title": "Looking for an automation engineer: n8n booking bot & stateful CRM sync workflow",
+    "text": "Hey everyone, We are currently building out an automated booking and lead intake flow via Telegram/webhooks, and we need some help setting up the backend logic in n8n. The core requirements we are trying to solve: Database-Level Protection: Using Postgres exclusion constraints or similar checks to handle time-slot locking so double bookings are caught instantly without letting cancelled slots block availability. State Continuity: Managing multi-step chat interactions so when a conflict error hits, the workflow doesn’t drop the user or force them to restart from scratch, but instead instantly prompts them with open alternative slots. Clean CRM Sync: Ensuring contacts and lead data sync smoothly without creating duplicate records on repeat submissions. If you have experience building robust, stateful chat bots and database-backed workflows in n8n and want to help us scope and build this out, drop a comment below or send me a message with a brief note on your relevant work or portfolio. 7 posts - 3 participants Read full topic",
+    "url": "https://community.n8n.io/t/looking-for-an-automation-engineer-n8n-booking-bot-stateful-crm-sync-workflow/332530",
+    "created_utc": 1796087101,
+    "score": 1,
+    "comments": 6,
+    "author": "Manisman",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 2.5,
+      "multiplier": 1.1,
+      "score": 2.75,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "hiring": true,
+      "hiring_matched": "Looking for an automation engineer"
+    },
+    "triage_reason": "Looking to hire an automation engineer for n8n backend setup.",
+    "pooled_on": "2026-12-01"
+  }
+]

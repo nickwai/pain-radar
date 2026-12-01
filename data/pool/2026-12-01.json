@@ -1,0 +1,122 @@
+[
+  {
+    "id": "discourse:community.shopify.com:725280",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Dozens of reports, same scammer, endless new stores. Is Shopify actually trying to stop this?",
+    "text": "I’m going to be direct, because polite reports clearly aren’t working. A scammer has been cloning our website on Shopify for months: our logo, our product photos, our descriptions, our brand name. Customers pay these fake stores believing they are buying from us. Then they come to us, angry, for orders we never received. We have reported dozens of these stores. Every single time, the process is the same: we submit evidence, we wait, the store eventually goes down, and within days the same operator is back on a new domain with an identical copy. Same template, same content, same scam. This is not a new bad actor each time. It is one operator that Shopify keeps allowing back in. So I want honest answers: How is it possible that someone banned for fraud can open a new store again and again without being stopped? What verification is done when a new store is created? Shopify has the data to link these stores together: payment details, identity, templates, copied assets. Why isn’t that used to block repeat offenders? Why does the entire burden fall on brand owners to find, document and report every single clone, while the scammer only needs a few minutes to relaunch? Is there any real escalation path for repeat infringement, or are brand owners expected to keep filing forms forever? And the question many merchants are asking: is Shopify simply unable to stop this, or is it choosing not to, because every new store is still a paying subscription? Every day a clone stays online, real people lose real money, and legitimate brands take the blame. Shopify’s reputation suffers too, because more and more shoppers now see a Shopify store as a red flag. If anyone from Shopify reads this, we are ready to provide full documentation of every reported store. And if other merchants are facing the same thing, please share what has actually worked for you. Staying silent clearly isn’t solving anything. 3 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/dozens-of-reports-same-scammer-endless-new-stores-is-shopify-actually-trying-to-stop-this/725280",
+    "created_utc": 1796024075,
+    "score": 8,
+    "comments": 2,
+    "author": "Green818",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 1.6,
+      "multiplier": 1.2,
+      "score": 10.92,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [
+        "every single time"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant repeatedly hit by clone stores scamming customers.",
+    "pooled_on": "2026-12-01"
+  },
+  {
+    "id": "discourse:community.shopify.com:725650",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How to move Compare-At Price into Regular Price",
+    "text": "Hi there, I have been running a Black Friday/Cyber Monday sale and spent day manually moving my regular price into the Compare-At price field and now I’m asking whether there’s a quick way to move those Compare-At prices BACK into regular? I have a rather large number of sku’s and would rather NOT export the entire catalogue for fear of making an error. Any help is greatly appreciated! Richie 9 posts - 7 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-to-move-compare-at-price-into-regular-price/725650",
+    "created_utc": 1796077657,
+    "score": 13,
+    "comments": 8,
+    "author": "Richie_Ramone",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 5.4,
+      "money_matched": [],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant needs a quick way to bulk revert compare-at prices.",
+    "pooled_on": "2026-12-01"
+  },
+  {
+    "id": "discourse:community.shopify.com:725218",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Feature Request: Display Customer Phone Number Column in the Abandoned Checkouts List",
+    "text": "Hi, Currently, in the Shopify Admin > Orders > Abandoned checkouts table, the main list view only shows the Checkout ID, Date, Customer Name, Email Status, Recovery Status, and Total. When our customer service team follows up on abandoned checkouts—especially in regions where phone calls or WhatsApp are the primary ways customers communicate—they have to click into each abandoned checkout individually just to check if a phone number was entered and copy it. This slows down follow-up response times significantly when handling high volumes. Suggested Improvement: Add a Phone Number column (or make it an optional toggleable column) directly in the main Abandoned checkouts list view whenever a customer provides a contact or shipping phone number. 10 posts - 6 participants Read full topic",
+    "url": "https://community.shopify.com/t/feature-request-display-customer-phone-number-column-in-the-abandoned-checkouts-list/725218",
+    "created_utc": 1796009169,
+    "score": 13,
+    "comments": 9,
+    "author": "Jie_Hui_Lee",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant missing phone numbers in abandoned checkouts list view.",
+    "pooled_on": "2026-12-01"
+  },
+  {
+    "id": "discourse:community.tradovate.com:12890",
+    "source": "discourse",
+    "channel": "community.tradovate.com",
+    "group": "trading",
+    "title": "Copy trading Tradovate prop accounts (Lucid, MyFundedFutures, BluSky) with a stop and target on every trade",
+    "text": "If you run Tradovate accounts at more than one prop firm, you’ve probably run into the same thing I did. Tradovate lets you create copy trade groups, which sounds great. But you can only group accounts at the same provider, and you have to size the order as the total across every account. So if I have 10 accounts and want 1 contract on each, I’m putting in a 10-contract order. That always felt weird to me. It doesn’t make much sense. The worst part for me was the brackets. I use some basic ATM settings. Hello, I like having a stop loss and a take profit on my trades, because the Nasdaq can jump 100 points in 5 seconds. Group orders don’t carry your ATM bracket. So when you copy across accounts you’re taking on more risk, not less, and that’s exactly when a stop and target matter most. If anything, copy trading should make TP and SL mandatory. A bit about me: I’ve traded stocks, crypto and options for 10+ years and futures for about a year. Right now I run 24 accounts across 8 prop firms, about 12 of them funded, mostly 50k. I’m also an IT veteran with 20+ years behind me, so when something doesn’t work the way I need it to, I usually end up building it. So I built a Chrome extension called Copy Trade for Tradovate. It went through Google’s Chrome Web Store review and was published, and in the first week about 30 people started trading with it. Shortly after launch I added a couple of things people asked for, like different modes. It copies across prop firms now. The catch is that it works through the browser, so each prop firm needs its Tradovate web trader open and logged in with the extension on. For me that’s easy. I use my spare laptop with one browser window on Lucid and another on MyFundedFutures, and on my desktop I’m trading BluSky. My trades get copied. Easy peasy. I kept it simple on purpose. Stops and targets go with the trade, and if you have a trailing ATM on your leader, the followers trail too. Move your stop up, and it moves up on all your followers. Everything gets logged, so you can be sure your signal was received. It copies live on Tradovate demo sessions, which covers most evaluation and sim-funded accounts. I was also tired of seeing $100 a month for unlimited copying. I get it: those tools connect to Tradovate through the API and come with a lot of bells and whistles. I didn’t need most of that. I needed something fast that just did the basics. So for the time I put into building and maintaining it, I’m only asking for the price of a coffee. If you want to try it, search “Copy Trade for Tradovate” in the Chrome Web Store. There’s a free trial too, and if you want longer access, just let me know. If you like it, a review or some honest feedback would mean a lot. I’ve got a couple more tools in the works that I’ll post about here. Whatever you use, check your firm’s copier rules first. Trading futures involves substantial risk of loss. How are you copying across your accounts right now? And do you put a stop and target on every copied trade? 3 posts - 2 participants Read full topic",
+    "url": "https://community.tradovate.com/t/copy-trading-tradovate-prop-accounts-lucid-myfundedfutures-blusky-with-a-stop-and-target-on-every-trade/12890",
+    "created_utc": 1795972959,
+    "score": 0,
+    "comments": 2,
+    "author": "Titon_Founder",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 1,
+      "pain": 0,
+      "engagement": 0.8,
+      "multiplier": 1.15,
+      "score": 0.92,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [
+        "$100"
+      ],
+      "always": true
+    },
+    "triage_reason": "Trader dealing with cumbersome multi-account copy trading limitations.",
+    "pooled_on": "2026-12-01"
+  }
+]

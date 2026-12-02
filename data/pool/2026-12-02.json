@@ -1,0 +1,92 @@
+[
+  {
+    "id": "discourse:community.shopify.com:725280",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Dozens of reports, same scammer, endless new stores. Is Shopify actually trying to stop this?",
+    "text": "I’m going to be direct, because polite reports clearly aren’t working. A scammer has been cloning our website on Shopify for months: our logo, our product photos, our descriptions, our brand name. Customers pay these fake stores believing they are buying from us. Then they come to us, angry, for orders we never received. We have reported dozens of these stores. Every single time, the process is the same: we submit evidence, we wait, the store eventually goes down, and within days the same operator is back on a new domain with an identical copy. Same template, same content, same scam. This is not a new bad actor each time. It is one operator that Shopify keeps allowing back in. So I want honest answers: How is it possible that someone banned for fraud can open a new store again and again without being stopped? What verification is done when a new store is created? Shopify has the data to link these stores together: payment details, identity, templates, copied assets. Why isn’t that used to block repeat offenders? Why does the entire burden fall on brand owners to find, document and report every single clone, while the scammer only needs a few minutes to relaunch? Is there any real escalation path for repeat infringement, or are brand owners expected to keep filing forms forever? And the question many merchants are asking: is Shopify simply unable to stop this, or is it choosing not to, because every new store is still a paying subscription? Every day a clone stays online, real people lose real money, and legitimate brands take the blame. Shopify’s reputation suffers too, because more and more shoppers now see a Shopify store as a red flag. If anyone from Shopify reads this, we are ready to provide full documentation of every reported store. And if other merchants are facing the same thing, please share what has actually worked for you. Staying silent clearly isn’t solving anything. 4 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/dozens-of-reports-same-scammer-endless-new-stores-is-shopify-actually-trying-to-stop-this/725280",
+    "created_utc": 1796024075,
+    "score": 17,
+    "comments": 3,
+    "author": "Green818",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 2.9,
+      "multiplier": 1.2,
+      "score": 12.48,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [
+        "every single time"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants struggle with repeated fake store cloning and slow takedowns.",
+    "pooled_on": "2026-12-02"
+  },
+  {
+    "id": "discourse:community.shopify.com:725723",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Way to let customers edit their own orders after checkout",
+    "text": "hello, I’m looking for a way to let my customers edit their own order after they place it. right now whenever someone wants to change a size or fix their address, they email us and we go into Shopify and edit it by hand before it ships. happens pretty much every day. i’ve read some older topics here but couldn’t really find a solution that fits what we need Is there an app that lets customers do this themselves for a little while after checkout? would be great if it works before the order gets fulfilled. Thanks in advance! 7 posts - 7 participants Read full topic",
+    "url": "https://community.shopify.com/t/way-to-let-customers-edit-their-own-orders-after-checkout/725723",
+    "created_utc": 1796109863,
+    "score": 4,
+    "comments": 6,
+    "author": "jgkid00",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 2.8,
+      "multiplier": 1.2,
+      "score": 5.16,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Manual daily chore handling customer order changes before fulfillment.",
+    "pooled_on": "2026-12-02"
+  },
+  {
+    "id": "discourse:community.shopify.com:726777",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Automatically Map Customer-Selected Sizes to Different Fulfilment Sizes Without Affecting Inventory",
+    "text": "Hi everyone, I’m looking for advice on a Shopify sizing and inventory management challenge. We have already built and launched a Shopify store for a client, and the store is currently live and operational. Cloud Texture Cloud Texture | Bamboo-Cotton Loungewear Sets in Kuwait Soft bamboo-cotton loungewear sets for men and women, designed in Kuwait. Four shades, three pieces per set, with delivery across Kuwait. The website is fairly straightforward, and we have already implemented a size chart and an additional size-selection guide to help customers choose the correct size. The challenge is that our client’s sizing runs approximately two sizes larger than standard market sizing. For example, their XS is equivalent to a standard M. We added a dropdown where customers can select their usual market size, and the store recommends the corresponding size. However, most customers are ignoring this additional option and simply selecting the size they normally wear. This is creating a fulfilment issue because our inventory is managed by a third-party fulfilment provider. What we want to achieve: We want to keep the customer-facing Shopify store exactly as straightforward as it is now, with standard size options: XS, S, M, L, XL, 2XL, 3XL. However, when a customer selects XS, we want Shopify to automatically send M as the actual size in the order to our fulfilment provider. The same logic would apply to the other sizes. Essentially, the customer sees and selects one size, but the corresponding two-sizes-larger variant is what gets processed for fulfilment. A few important points: The store is already live and processing orders. We already have a size chart and size guide in place. The client specifically wants this automated size conversion because customers aren’t following the size guide. We want to avoid disrupting existing inventory tracking, stock levels, or third-party fulfilment integrations. Ideally, we’d like to achieve this without developing a custom app or significantly changing the existing storefront. My questions: Is there a native Shopify solution for mapping one customer-facing variant to a different inventory variant or SKU? Can Shopify Flow or an existing Shopify configuration handle this? Are there any reliable third-party apps that can achieve this without creating inventory discrepancies? Has anyone implemented a similar solution while keeping an existing live store operational? We’re particularly concerned about making changes to a live store and potentially affecting inventory synchronisation or fulfilment. I’d appreciate any recommendations or real-world experiences. Thanks! 4 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/automatically-map-customer-selected-sizes-to-different-fulfilment-sizes-without-affecting-inventory/726777",
+    "created_utc": 1796157422,
+    "score": 3,
+    "comments": 3,
+    "author": "LearnCurve",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 1.5,
+      "multiplier": 1.2,
+      "score": 1.8,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Mapping custom size selections to fulfillment sizes without breaking inventory.",
+    "pooled_on": "2026-12-02"
+  }
+]

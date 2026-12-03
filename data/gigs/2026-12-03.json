@@ -1,0 +1,60 @@
+[
+  {
+    "id": "discourse:community.n8n.io:333076",
+    "source": "discourse",
+    "channel": "community.n8n.io",
+    "group": "automation",
+    "title": "[HIRING] n8n & AI Automation Developer – Long-Term Startup Partnership (Remote)",
+    "text": "I’m the founder of Cozarf Digital , an early-stage AI automation agency focused on helping businesses save time, reduce manual work and increase revenue through intelligent automation. I’m looking for a skilled and ambitious n8n developer interested in building a long-term business partnership. Requirements: Experience with n8n and AI agents. Knowledge of APIs, webhooks and integrations. Ability to build and troubleshoot business automations. Reliable communication and professionalism. Interest in growing a startup. Your responsibilities: Develop and maintain client automations. Build demonstrations for potential customers. Test and troubleshoot workflows. I’ll handle business management, operations and client relationships, while a dedicated sales partner will focus on customer acquisition. Compensation: Project-based compensation or revenue sharing, negotiated before accepting client projects. We are currently a zero-budget startup, so there is no guaranteed salary. Location: Fully remote, worldwide. How to apply: Send me a private message on the n8n Community with: Your name and experience. Examples of previous automation projects. Your availability. Your preferred compensation arrangement. I’m looking for someone who wants to grow alongside the company and build something meaningful from the ground up. Replies are closed - contact the author using email, application form or direct message. Read more here . 1 post - 2 participants Read full topic",
+    "url": "https://community.n8n.io/t/hiring-n8n-ai-automation-developer-long-term-startup-partnership-remote/333076",
+    "created_utc": 1796218368,
+    "score": 3,
+    "comments": 0,
+    "author": "Cozarf",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.3,
+      "multiplier": 1.1,
+      "score": 0.33,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "hiring": true,
+      "hiring_matched": "[HIRING]"
+    },
+    "triage_reason": "Agency founder looking to hire a long-term n8n and AI automation developer.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:discuss.frappe.io:166149",
+    "source": "discourse",
+    "channel": "discuss.frappe.io",
+    "group": "saas",
+    "title": "We Are Hiring: ERPNext Functional Consultant – Oil & Gas Industry",
+    "text": "We are looking for an experienced ERPNext Functional Consultant to support our company’s ERP transformation initiative, involving the migration from an existing Oracle-based ERP system to ERPNext . The ideal candidate should have strong functional expertise in ERPNext implementation, business process mapping, data migration, and UAT, preferably with prior experience in the Oil & Gas industry and project-based business operations . Scope of Work Review and understand existing business processes and workflows in our Oracle-based ERP system. Conduct functional assessment and gap analysis between Oracle ERP and ERPNext. Develop business process mapping and migration strategies from Oracle ERP to ERPNext. Support functional configuration and implementation of ERPNext modules. Understand and streamline Oil & Gas industry-specific business processes. Support project-based operations, including project costing, budgeting, procurement, material management, job costing, and project profitability. Review and validate Chart of Accounts, financial workflows, inventory processes, purchasing, sales, and project accounting. Coordinate with the technical implementation team for customizations, integrations, and reporting requirements. Lead and support User Acceptance Testing (UAT), identify functional gaps, and ensure business requirements are properly addressed. Assist with data migration validation, opening balances, and historical transaction reconciliation. Conduct end-user training and provide functional handholding during implementation, cutover, and post-go-live support. Prepare functional documentation, process flows, and Standard Operating Procedures (SOPs). Required Qualifications & Experience Proven experience as an ERPNext Functional Consultant. Hands-on experience in ERP implementation and migration projects. Previous experience in Oracle ERP to ERPNext migration will be a significant advantage. Experience working with Oil & Gas companies, preferably in project-based operations. Strong understanding of finance and accounting, procurement, inventory, project management, and operational workflows. Experience in ERP data migration, process mapping, gap analysis, UAT, and end-user training. Ability to work closely with business users, management, and technical implementation teams. Strong analytical, communication, and problem-solving skills. Engagement Details Position: ERPNext Functional Consultant Project: Oracle ERP to ERPNext Migration Industry: Oil & Gas Engagement: Full-time Location: Qatar Availability: Immediate How to Apply Interested candidates are requested to share their updated CV/profile, highlighting: Previous ERPNext implementation and migration projects. Specific experience in Oracle ERP to ERPNext migration. Oil & Gas industry experience and relevant project references. ERPNext modules implemented and areas of functional expertise. Experience in data migration, UAT, cutover, and go-live support. Expected professional fees / salary and availability. Interested candidates can contact us via LinkedIn DM or email their profiles to mikdanem2025@gmail.com with the subject: ERPNext Functional Consultant We look forward to connecting with experienced ERP professionals who can support our ERP transformation journey. 3 posts - 3 participants Read full topic",
+    "url": "https://discuss.frappe.io/t/we-are-hiring-erpnext-functional-consultant-oil-gas-industry/166149",
+    "created_utc": 1796189616,
+    "score": 0,
+    "comments": 2,
+    "author": "MIK",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.8,
+      "multiplier": 1.25,
+      "score": 1.0,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "hiring": true,
+      "hiring_matched": "We Are Hiring"
+    },
+    "triage_reason": "Company looking to hire an ERPNext functional consultant for an implementation.",
+    "pooled_on": "2026-12-03"
+  }
+]

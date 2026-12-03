@@ -1,0 +1,269 @@
+[
+  {
+    "id": "discourse:community.make.com:121069",
+    "source": "discourse",
+    "channel": "community.make.com",
+    "group": "saas",
+    "title": "How do I set up my own server so my AI assistant can browse without getting blocked?",
+    "text": "I want to create my own server for my AI assistant to browse through. Here is the problem. Every time an AI assistant or a bot browses from its own server, it gets blocked because the traffic is coming from a server farm. Amazon blocks it every single time and says it is against their agreement. X does the same thing, and so do many other websites. These are personal things I am trying to do. I am not abusing anything, sending out massive messages, or doing anything crazy. I just want my assistant to do normal browsing and normal logged-in work for me. The trick, as far as I can tell, is that the browsing has to run from a setup of my own, somewhere that is not a server farm. I do not know how to explain it better than that, and I do not know how to build it. So my question is simple: how do people do this? If you have any ideas about how to explain it to me, I am listening. And if you can build it, I am happy to pay. 15 posts - 14 participants Read full topic",
+    "url": "https://community.make.com/t/how-do-i-set-up-my-own-server-so-my-ai-assistant-can-browse-without-getting-blocked/121069",
+    "created_utc": 1796108550,
+    "score": 3,
+    "comments": 14,
+    "author": "Justadude",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.25,
+      "score": 5.62,
+      "money_matched": [],
+      "pain_matched": [
+        "every single time"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Developer needs a residential proxy server setup so their AI assistant can browse without getting blocked.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:726507",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you know your contact form is actually delivering?",
+    "text": "I keep having the same worry with my contact form. Customers tell me they filled it in, but some messages just never arrive in my inbox, and I only find out days later when the customer chases me. The form itself says thank you, so the customer thinks it worked. I have started checking the form app’s inbox myself every morning, but that feels like the wrong way round — I want to hear about it the day something stops working, not find out from an angry customer. How do other store owners handle this? Do you check your submissions manually, or is there something that tells you straight away when a delivery fails? And what do you do about quote requests where the customer never hears back? 12 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-know-your-contact-form-is-actually-delivering/726507",
+    "created_utc": 1796133365,
+    "score": 16,
+    "comments": 11,
+    "author": "FarihaSid",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 12.6,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant suffering from silent contact form delivery failures losing customer leads.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:727374",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Wholesale/B2B sellers, how do you chase unpaid invoices?",
+    "text": "For those of you selling wholesale on net terms (whether through Shopify’s B2B or invoicing outside Shopify and syncing to QuickBooks), getting paid seems harder than making the sale lol. Reminders go out once or twice, then the invoice just sits there at 45+ days. What’s your process? Manual emails, calls, some app, or someone on staff who handles it? And roughly how long are customers taking to pay you right now? 6 posts - 5 participants Read full topic",
+    "url": "https://community.shopify.com/t/wholesale-b2b-sellers-how-do-you-chase-unpaid-invoices/727374",
+    "created_utc": 1796217197,
+    "score": 12,
+    "comments": 5,
+    "author": "Micheal45K",
+    "signals": {
+      "combo": false,
+      "money": 2,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 10.8,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Wholesale merchant struggling with a manual, tedious recurring chore of chasing overdue net-term invoices.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:726913",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "New wholesale buyers without an account: how do they ask you for a price?",
+    "text": "Hey everyone, I’m from Indonesia and currently learning how Shopify stores handle wholesale orders. I tried setting up Shopify B2B on a Basic plan. It works fine for customers who already have an account. They can see wholesale prices, and I can manage their orders through draft orders. But what about new customers who want to buy in bulk but don’t have an account yet? I couldn’t find a simple way for them to ask for a price. They can only use the regular contact form, and the message goes straight to my email. Then I have to enter everything again in Shopify. I’m curious how you handle this in your store. When someone new asks for wholesale prices, where do you usually get the request? Email, contact form, phone, or an app? Do you ask them to create an account first, or do you send them a price quote right away? Just curious how other store owners deal with this. Thanks! 9 posts - 9 participants Read full topic",
+    "url": "https://community.shopify.com/t/new-wholesale-buyers-without-an-account-how-do-they-ask-you-for-a-price/726913",
+    "created_utc": 1796201308,
+    "score": 24,
+    "comments": 8,
+    "author": "andremrshndt",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 7.2,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Store owner lacking a simple native way for new wholesale customers to request price quotes without pre-existing accounts.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:725723",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Way to let customers edit their own orders after checkout",
+    "text": "hello, I’m looking for a way to let my customers edit their own order after they place it. right now whenever someone wants to change a size or fix their address, they email us and we go into Shopify and edit it by hand before it ships. happens pretty much every day. i’ve read some older topics here but couldn’t really find a solution that fits what we need Is there an app that lets customers do this themselves for a little while after checkout? would be great if it works before the order gets fulfilled. Thanks in advance! 13 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/way-to-let-customers-edit-their-own-orders-after-checkout/725723",
+    "created_utc": 1796109863,
+    "score": 11,
+    "comments": 12,
+    "author": "jgkid00",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 5.4,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant wasting daily manual labor going into Shopify to edit customer orders before fulfillment.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:727591",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Need advice or recommendations for better sourcing",
+    "text": "I’m somewhat new to ecommerce and dropshipping and my store has already gotten an handful of orders since launching two weeks ago. The problem is my supplier. I’ve been using cjdropship because they had everything I need. The problem is that they’ve managed to screw up every single order and I’ve had to hound them relentlessly just to get the orders right and sent out. Can anyone help me improve my sourcing? Have a look at my store to get an idea of what I’m selling Kojin Hearth Kojin Hearth | Social Tabletop Cooking Equipment Electric tabletop hot pot, Korean BBQ, and dessert cookers with no open flame and a standard outlet, plus the chopsticks, sauce dishes, and porcelain for the table. Free US shipping. 10 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/need-advice-or-recommendations-for-better-sourcing/727591",
+    "created_utc": 1796269561,
+    "score": 12,
+    "comments": 9,
+    "author": "Kojin",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Dropshipper dealing with poor supplier performance ruining every single order and needing better sourcing solutions.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:community.shopify.com:726777",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Automatically Map Customer-Selected Sizes to Different Fulfilment Sizes Without Affecting Inventory",
+    "text": "Hi everyone, I’m looking for advice on a Shopify sizing and inventory management challenge. We have already built and launched a Shopify store for a client, and the store is currently live and operational. Cloud Texture Cloud Texture | Bamboo-Cotton Loungewear Sets in Kuwait Soft bamboo-cotton loungewear sets for men and women, designed in Kuwait. Four shades, three pieces per set, with delivery across Kuwait. The website is fairly straightforward, and we have already implemented a size chart and an additional size-selection guide to help customers choose the correct size. The challenge is that our client’s sizing runs approximately two sizes larger than standard market sizing. For example, their XS is equivalent to a standard M. We added a dropdown where customers can select their usual market size, and the store recommends the corresponding size. However, most customers are ignoring this additional option and simply selecting the size they normally wear. This is creating a fulfilment issue because our inventory is managed by a third-party fulfilment provider. What we want to achieve: We want to keep the customer-facing Shopify store exactly as straightforward as it is now, with standard size options: XS, S, M, L, XL, 2XL, 3XL. However, when a customer selects XS, we want Shopify to automatically send M as the actual size in the order to our fulfilment provider. The same logic would apply to the other sizes. Essentially, the customer sees and selects one size, but the corresponding two-sizes-larger variant is what gets processed for fulfilment. A few important points: The store is already live and processing orders. We already have a size chart and size guide in place. The client specifically wants this automated size conversion because customers aren’t following the size guide. We want to avoid disrupting existing inventory tracking, stock levels, or third-party fulfilment integrations. Ideally, we’d like to achieve this without developing a custom app or significantly changing the existing storefront. My questions: Is there a native Shopify solution for mapping one customer-facing variant to a different inventory variant or SKU? Can Shopify Flow or an existing Shopify configuration handle this? Are there any reliable third-party apps that can achieve this without creating inventory discrepancies? Has anyone implemented a similar solution while keeping an existing live store operational? We’re particularly concerned about making changes to a live store and potentially affecting inventory synchronisation or fulfilment. I’d appreciate any recommendations or real-world experiences. Thanks! 9 posts - 7 participants Read full topic",
+    "url": "https://community.shopify.com/t/automatically-map-customer-selected-sizes-to-different-fulfilment-sizes-without-affecting-inventory/726777",
+    "created_utc": 1796157422,
+    "score": 14,
+    "comments": 8,
+    "author": "LearnCurve",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant needing to automatically map customer-selected sizes to fulfillment sizes without breaking live inventory sync.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "discourse:discuss.frappe.io:166158",
+    "source": "discourse",
+    "channel": "discuss.frappe.io",
+    "group": "saas",
+    "title": "How to Prevent Cash Account Balance from Going Negative in ERPNext 16?",
+    "text": "Hello everyone, I’m using ERPNext 16 and I have a question regarding cash account balances. Currently, ERPNext allows users to submit purchase invoices and payment entries even when the available cash balance is insufficient. This can result in a negative balance in the cash account. For example: Available cash balance: 5,000 EGP Purchase payment amount: 7,000 EGP ERPNext allows the transaction to be submitted, resulting in a negative cash balance. My questions: Is there a built-in setting in ERPNext to prevent cash accounts from having a negative balance? Can ERPNext validate the available account balance before submitting a Payment Entry, Purchase Invoice (with immediate payment), or Journal Entry? Is there an official or recommended approach to enforce this restriction without modifying the ERPNext core code? If a custom solution is required, would a Server Script be sufficient, or is a custom Frappe app recommended? I want the system to completely prevent the transaction from being submitted if the cash account balance is insufficient, rather than just displaying a warning. Thanks in advance! 3 posts - 2 participants Read full topic",
+    "url": "https://discuss.frappe.io/t/how-to-prevent-cash-account-balance-from-going-negative-in-erpnext-16/166158",
+    "created_utc": 1796225172,
+    "score": 2,
+    "comments": 2,
+    "author": "m7amedenho",
+    "signals": {
+      "combo": false,
+      "money": 2,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 1.0,
+      "multiplier": 1.25,
+      "score": 8.75,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "ERP user suffering from cash account balances going negative due to missing validation checks in ERPNext 16.",
+    "pooled_on": "2026-12-03"
+  },
+  {
+    "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/what-do-you-do-when-an-estimate-goes-unanswered.464997/",
+    "source": "rss",
+    "channel": "contractortalk-biz",
+    "group": "trades",
+    "title": "What do you do when an estimate goes unanswered?",
+    "text": "Genuine question — I've been talking to a lot of shops lately. You send the quote, hear nothing back. Do you follow up? How many times, and how — call, text, email? Or just move on to the next job? Trying to understand what actually works vs. what everyone means to do but doesn't. What's your process?",
+    "url": "https://www.contractortalk.com/threads/what-do-you-do-when-an-estimate-goes-unanswered.464997/",
+    "created_utc": 1796254565,
+    "score": 0,
+    "comments": 0,
+    "author": "TradeStack",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.0,
+      "multiplier": 1.0,
+      "score": 3.0,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Contractor dealing with the recurring operational chore of following up on unanswered estimates.",
+    "pooled_on": "2026-12-03"
+  }
+]

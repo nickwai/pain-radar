@@ -1,23 +1,10 @@
 {
-  "fetched_at": 1796278844,
+  "fetched_at": 1796319636,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
   ],
   "posts": [
-    {
-      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/gloves.525231/",
-      "source": "rss",
-      "channel": "lawnsite-bizops",
-      "group": "trades",
-      "title": "Gloves",
-      "text": "You cold weather guys. Any recommendations for some great gloves you can work in that will really keep your hands warm but still allow freedom to run a mower and blower with? I want to buy some for the guys as it's really starting to get cold and we still have a month's left of cleanups to do.",
-      "url": "https://www.lawnsite.com/threads/gloves.525231/",
-      "created_utc": 1796143805,
-      "score": 0,
-      "comments": 0,
-      "author": "FLC2000"
-    },
     {
       "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/for-those-that-use-jobber-what-are-your-likes-and-dislikes.525221/",
       "source": "rss",
@@ -26,7 +13,7 @@
       "title": "For those that use Jobber, what are your likes and dislikes",
       "text": "After going back and forth with hand written filled out sheets for lawn cutting crews our bookkeeper said to look into Jobber to streamline the process, lessen mistakes trying to decipher illegible handwriting and get invoice review times under control. We spoke to a rep on friday and of course everything LOOKED fine but wanted to get opinions from those that use it, tried to use it, love it, hate it, or list what your experience was while implementing it. How was the onboarding process and... For those that use Jobber, what are your likes and dislikes",
       "url": "https://www.lawnsite.com/threads/for-those-that-use-jobber-what-are-your-likes-and-dislikes.525221/",
-      "created_utc": 1796240784,
+      "created_utc": 1796284075,
       "score": 0,
       "comments": 0,
       "author": "Ocutter73"
@@ -43,6 +30,19 @@
       "score": 0,
       "comments": 0,
       "author": "JFGLN"
+    },
+    {
+      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/what-to-charge.465913/",
+      "source": "rss",
+      "channel": "contractortalk-biz",
+      "group": "trades",
+      "title": "What to charge?",
+      "text": "Hello all, I relocated from Long Island to Summerville SC and don't really know what the going rate is down here. I know a lot of you will say you charge flat rate by the job, which is what I do, but of course a flat rate is always based on the job taking X hours at Y $/hr. BTW, although my company name is Master Handyman Services Inc, I'm really a master craftsman doing custom work. Up north I was getting$140/hr. Does anyone have suggestions on what to charge down here? Another forum... What to charge?",
+      "url": "https://www.contractortalk.com/threads/what-to-charge.465913/",
+      "created_utc": 1796304633,
+      "score": 0,
+      "comments": 0,
+      "author": "ace_3s3s3s"
     },
     {
       "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/ai-homemade-estimating-tools-and-process.465615/",

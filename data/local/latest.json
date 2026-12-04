@@ -1,10 +1,23 @@
 {
-  "fetched_at": 1796379006,
+  "fetched_at": 1796406094,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
   ],
   "posts": [
+    {
+      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
+      "source": "rss",
+      "channel": "lawnsite-bizops",
+      "group": "trades",
+      "title": "Looking Ahead to 2027",
+      "text": "This time of year I always start making a list of goals for the upcoming year. Usually, it's a list of things that need fixing, improving, or just getting done. What are some things you're looking to tackle in 2027?",
+      "url": "https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
+      "created_utc": 1796401421,
+      "score": 0,
+      "comments": 0,
+      "author": "JFGLN"
+    },
     {
       "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/gloves.525231/",
       "source": "rss",
@@ -32,19 +45,6 @@
       "author": "Ocutter73"
     },
     {
-      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/investing-%E2%80%93-retirement-plans-and-building-wealth.525141/",
-      "source": "rss",
-      "channel": "lawnsite-bizops",
-      "group": "trades",
-      "title": "Investing – Retirement Plans and Building Wealth",
-      "text": "Investing – Retirement Plans and Building Wealth Curious what everyone is doing when it comes to investing and building wealth outside of their lawn and landscape businesses. For those with employees, do you offer a retirement plan or matching contributions as a benefit? For the solo operators, are you investing in a SEP IRA, Solo 401(k), traditional IRA, or something else? And beyond retirement accounts, are you investing in stocks, real estate, or other opportunities? Or maybe... Investing – Retirement Plans and Building Wealth",
-      "url": "https://www.lawnsite.com/threads/investing-%E2%80%93-retirement-plans-and-building-wealth.525141/",
-      "created_utc": 1796216491,
-      "score": 0,
-      "comments": 0,
-      "author": "JFGLN"
-    },
-    {
       "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/what-to-charge.465913/",
       "source": "rss",
       "channel": "contractortalk-biz",
@@ -52,7 +52,7 @@
       "title": "What to charge?",
       "text": "Hello all, I relocated from Long Island to Summerville SC and don't really know what the going rate is down here. I know a lot of you will say you charge flat rate by the job, which is what I do, but of course a flat rate is always based on the job taking X hours at Y $/hr. BTW, although my company name is Master Handyman Services Inc, I'm really a master craftsman doing custom work. Up north I was getting$140/hr. Does anyone have suggestions on what to charge down here? Another forum... What to charge?",
       "url": "https://www.contractortalk.com/threads/what-to-charge.465913/",
-      "created_utc": 1796352571,
+      "created_utc": 1796404760,
       "score": 0,
       "comments": 0,
       "author": "ace_3s3s3s"

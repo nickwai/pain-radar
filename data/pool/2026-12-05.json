@@ -1,0 +1,273 @@
+[
+  {
+    "id": "discourse:community.shopify.dev:40346",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "Fetch invoice numbers from auto generated Shopify invoice in the EU",
+    "text": "Hello together, this is my first post here, so I am not sure, if I chose the correct topic. I am currently trying to develop an CSV export tool for my tax advisor. I have seen, that Shopify generates invoices for orders automatically as long as they are in the EU or UK. My tax advisor needs the invoice numbers from these invoices and I want to build an automatic export for it, so I don’t need to extract them manually. But I can’t find any API endpoint or GraphQL field for that. Do I misunderstand the invoice system or why are they not accessible by API. I would be so happy about an answer. Kevin 2 posts - 2 participants Read full topic",
+    "url": "https://community.shopify.dev/t/fetch-invoice-numbers-from-auto-generated-shopify-invoice-in-the-eu/40346",
+    "created_utc": 1796403019,
+    "score": 0,
+    "comments": 1,
+    "author": "Kevin_Hartmann",
+    "signals": {
+      "combo": true,
+      "money": 4,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.4,
+      "multiplier": 1.2,
+      "score": 20.28,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Need API endpoint to export EU tax invoice numbers.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.dev:40316",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "Supported way to get B2B buyer context in a customer account UI extension",
+    "text": "Context We build an extension-only app (no backend) for a B2B store. A full-page customer account UI extension ( customer-account.page.render , API 2026-10) shows the buyer’s saved product lists with prices, quantity steppers and an “add to cart” link. For a B2B buyer, shopify.query (Storefront API) returns the base variant price and no company quantity rules, because the query has no buyer context. Cart and checkout correctly apply the company catalog. What works today (workaround) In the extension, call the Customer Account API mutation storefrontCustomerAccessTokenCreate to get a Storefront customer access token. Pass it, with the buyer’s company location, to @inContext : query ($ids: [ID!]!, $country: CountryCode, $token: String!, $location: ID) @inContext(country: $country, buyer: { customerAccessToken: $token, companyLocationId: $location }) { nodes(ids: $ids) { ... on Product { variants(first: 100) { nodes { price { amount currencyCode } quantityRule { minimum maximum increment } quantityPriceBreaks(first: 10) { nodes { minimumQuantity price { amount } } } } } } } } This returns the company catalog price, quantity rules and volume pricing, matching the cart. The problem storefrontCustomerAccessTokenCreate is deprecated since 2025-01 (“will be removed in a future version”). The changelog says the Storefront API now accepts Customer Account API access tokens directly in BuyerInput . But a customer account UI extension never sees that access token: fetch(\"shopify://customer-account/api/…\") and shopify.query add their own credentials. Questions What is the supported way for a customer account UI extension to query the Storefront API in the buyer’s B2B context (catalog prices, quantity rules, volume pricing), without a backend? Is there a planned removal version or date for storefrontCustomerAccessTokenCreate ? If there is no supported path yet, is buyer context for shopify.query in customer account extensions on the roadmap? For example, applied automatically from purchasingCompany , as cart and checkout already do. Related: [Feature request] B2B contextual pricing in Customer Account UI extensions and B2b Quantity Rule Customer Account Extension raise the same need. Neither has an answer yet. 2 posts - 2 participants Read full topic",
+    "url": "https://community.shopify.dev/t/supported-way-to-get-b2b-buyer-context-in-a-customer-account-ui-extension/40316",
+    "created_utc": 1796338309,
+    "score": 4,
+    "comments": 1,
+    "author": "Laurie_Madagence",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.8,
+      "multiplier": 1.2,
+      "score": 2.76,
+      "money_matched": [],
+      "pain_matched": [
+        "workaround"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "B2B app needs store context pricing in customer account extensions.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:729016",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Looking for a flat-rate COGS & net profit setup (no order-tier jumps, no Meta/Google ad sync needed)",
+    "text": "Hi everyone, Helping a small organic-first Shopify store figure out a clean way to track true net profit (historical COGS changes, gateway fees, shipping, and partial refunds) without getting hit by steep order-volume pricing tiers. Most popular apps like TrueProfit or Triple Whale bundle heavy Meta/TikTok ad attribution that organic/email-driven stores don’t really use, while older flat-rate options like Delirious Profit seem unmaintained/broken. On the other hand, Shopify’s native reports don’t track historical unit cost changes or payment fees cleanly. For merchants or folks here running low-ad stores: What are you currently using (app or Google Sheets workflow) that handles historical COGS and partial refunds accurately without paying $50-$100+/mo? Is manual/CSV monthly entry for marketing/fixed expenses acceptable if order-level COGS + gateway fees are automated, or is live ad-account sync a must-have? Would love to hear what’s actually working for you in practice. 4 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/looking-for-a-flat-rate-cogs-net-profit-setup-no-order-tier-jumps-no-meta-google-ad-sync-needed/729016",
+    "created_utc": 1796431446,
+    "score": 6,
+    "comments": 3,
+    "author": "sxhtgxf",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 2,
+      "pain": 1,
+      "engagement": 1.8,
+      "multiplier": 1.2,
+      "score": 17.16,
+      "money_matched": [
+        "/mo"
+      ],
+      "pain_matched": [
+        "broken"
+      ],
+      "cash_matched": [
+        "$50",
+        "$100"
+      ],
+      "always": true
+    },
+    "triage_reason": "Shopify store needs simple net profit tracking without heavy ad attribution apps.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:728335",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Replacing Stocky for physical retail: does anything handle supplier PDF → margin repricing + changed-price shelf tags?",
+    "text": "Hi everyone — quick operational question for brick-and-mortar merchants migrating off Stocky. Are you currently using two separate tools (one to receive POs/update unit costs, and Retail Barcode Labels / another app to re-tag shelves), or did you find one workflow that: reads supplier PDF/Excel invoices, flags cost increases against your category target margins (while ignoring temporary promo deals), updates Shopify retail prices + stock, and queues shelf price tags only for SKUs whose retail price changed? Curious how other physical stores with a lot of SKUs are handling this today, and what’s still missing. Thanks! 10 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/replacing-stocky-for-physical-retail-does-anything-handle-supplier-pdf-margin-repricing-changed-price-shelf-tags/728335",
+    "created_utc": 1796334469,
+    "score": 20,
+    "comments": 9,
+    "author": "DepanneurAlescio_QC",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 7.2,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Physical store needs unified supplier invoice processing and shelf tag printing.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:728353",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Secure file uploads within a custom Shopify product configurator",
+    "text": "Hi everyone, I’m developing a custom prescription lens configurator for my Shopify eyewear store. Everything is working well except file uploads, and I’m hoping someone can point me in the right direction. Customers need to upload a prescription (PDF, JPG or PNG) within a custom product-page popup. Each file must be associated with the correct pair of glasses, including when customers purchase multiple pairs, and be privately accessible to staff from the Shopify order. Ideally, the actual files would be stored in Google Drive rather than publicly accessible URLs. We’ve tried: Upload-Lift and Uploadery, but haven’t been able to get reliable integration with our custom popup and AJAX cart. Uploadery support confirmed it doesn’t support our setup. Google Apps Script through a Shopify app proxy. Google returned an error page before our script could be confirmed to run. A direct browser connection to Google Apps Script, which also returned an error during our private test. Shopify Support suggested using a hosted backend between the app proxy and Google Drive. We have an existing DigitalOcean server available, but haven’t yet established the secure connection to Drive. Has anyone successfully implemented something similar? I’d appreciate advice on the simplest reliable architecture, particularly for secure uploads, per-item association and private staff access. We’re trying to avoid unnecessary apps, recurring costs and a complicated customer experience. Thanks in advance for any guidance! 9 posts - 9 participants Read full topic",
+    "url": "https://community.shopify.com/t/secure-file-uploads-within-a-custom-shopify-product-configurator/728353",
+    "created_utc": 1796342630,
+    "score": 18,
+    "comments": 8,
+    "author": "Lloyd_Varju",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Eyewear merchant needs secure file uploads in a product configurator.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:728257",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Unfamiliar jamkeys.com customer accounts syncing to Mailchimp, anyone else?",
+    "text": "Has anyone using Shopify with Mailchimp seen unfamiliar customer accounts using jamkeys.com or dev.jamkeys.com , with their store name in the email address? I found three that appeared in Shopify and then Mailchimp. One shows account creation and first sign-in together, followed by a Mailchimp welcome email two minutes later. I have marketing double opt-in enabled and am investigating with Mailchimp. Has anyone identified the source or confirmed whether this is integration testing?” 11 posts - 5 participants Read full topic",
+    "url": "https://community.shopify.com/t/unfamiliar-jamkeys-com-customer-accounts-syncing-to-mailchimp-anyone-else/728257",
+    "created_utc": 1796318956,
+    "score": 22,
+    "comments": 10,
+    "author": "Cathy_Enright",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchant investigating suspicious customer account syncs into Mailchimp.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:728256",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "FedEx adjustments through Shopify Shipping with no proof. Share your story here",
+    "text": "I know this has been discussed before, but I think small sellers need to start compiling the data so we can push back on the carriers together. From what I’ve seen, FedEx is the biggest culprit. I run a small vintage shop, so every box is a different size. I paid $88.84 for a FedEx label on a 25 pound box I measured at 35 x 32 x 10. Weeks after delivery, FedEx billed it as 139 pounds, said it was twice as tall, and added $452.14. This year I sent a bigger box to California for $169.25 with no adjustment. Shipping “adjustments” at this amount will kill my business. FedEx won’t share the scan behind its measurement. Shopify won’t submit a dispute without photos of a box that’s already delivered, won’t hold the charge, and won’t escalate. FedEx makes the claim, but the burden of proof is on us. If this has happened to you, please reply with: Platform and carrier Label cost and adjustment amount What you measured vs. what they claimed Whether you got proof or a refund One seller is easy to brush off. Hundreds of real numbers in one place are not. 4 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/fedex-adjustments-through-shopify-shipping-with-no-proof-share-your-story-here/728256",
+    "created_utc": 1796318936,
+    "score": 6,
+    "comments": 3,
+    "author": "loomvintage",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 2,
+      "pain": 0,
+      "engagement": 1.8,
+      "multiplier": 1.2,
+      "score": 2.16,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [
+        "$88.84",
+        "$452.14",
+        "$169.25"
+      ],
+      "always": true
+    },
+    "triage_reason": "Small merchant compiling data on unfair carrier shipping adjustments.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "discourse:community.shopify.com:728889",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "[Feature Request] Tablet/iPad version of Shopify mobile apps",
+    "text": "The Shopify admin is first and foremost a desktop web experience. With the mobile apps stores can be more easily managed on the go compared to before in a mobile browser. I would love to see tablet/iPad versions of those apps that responsively adjust to the screenspace of the device. That way apps are also shown in the more common form factor and can expand their interfaces better. Apparently, there was a tablet version once: changelog.shopify.com Updated the Shopify app's navigation experience on tablet - Shopify Changelog Update: We've replaced the tab bar with a sidebar when using the Shopify app on tablet, providing quick access to important pages, sales channels... I assume that with the new redesign that was lost: changelog.shopify.com A faster Shopify app with a refreshed look - Shopify Changelog We're rolling out an updated Shopify app for iOS and Android. Faster app launch, faster screens, smoother transitions. The updated app has a mobile... If there is a reason why they don’t exist, I would love to learn why. 2 posts - 2 participants Read full topic",
+    "url": "https://community.shopify.com/t/feature-request-tablet-ipad-version-of-shopify-mobile-apps/728889",
+    "created_utc": 1796392568,
+    "score": 6,
+    "comments": 1,
+    "author": "Joda_Stoesser",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 1.0,
+      "multiplier": 1.2,
+      "score": 1.2,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Request for a tablet-optimized version of the Shopify mobile app.",
+    "pooled_on": "2026-12-05"
+  },
+  {
+    "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/what-do-you-do-when-an-estimate-goes-unanswered.464997/",
+    "source": "rss",
+    "channel": "contractortalk-biz",
+    "group": "trades",
+    "title": "What do you do when an estimate goes unanswered?",
+    "text": "Genuine question — I've been talking to a lot of shops lately. You send the quote, hear nothing back. Do you follow up? How many times, and how — call, text, email? Or just move on to the next job? Trying to understand what actually works vs. what everyone means to do but doesn't. What's your process?",
+    "url": "https://www.contractortalk.com/threads/what-do-you-do-when-an-estimate-goes-unanswered.464997/",
+    "created_utc": 1796353988,
+    "score": 0,
+    "comments": 0,
+    "author": "TradeStack",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.0,
+      "multiplier": 1.0,
+      "score": 3.0,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Contractors dealing with unanswered estimates and needing follow-up workflows.",
+    "pooled_on": "2026-12-05"
+  }
+]

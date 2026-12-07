@@ -1,0 +1,186 @@
+[
+  {
+    "id": "discourse:community.nocodb.com:2588",
+    "source": "discourse",
+    "channel": "community.nocodb.com",
+    "group": "saas",
+    "title": "How should I track wearable breast pump usage without a spreadsheet mess?",
+    "text": "My wife uses a wearable pump and I’ve been keeping track of pump sessions, output, and cleaning cycles in a plain spreadsheet that’s gotten unwieldy. I thought NocoDB might be a better fit since I can link sessions to a pumps table and a cleaning-log table, and set up a simple form on my phone for quick entry. What I’m unsure about is how well the mobile view handles this during a late-night session, and whether rollup fields on linked records would let me see daily totals per pump without formulas everywhere. I’d also like to attach a photo of each bottle label as a record, but I don’t know if that gets heavy over time. I’m just doing this at home for the two of us, so I don’t need anything fancy. Has anyone set up a similar linked-record tracker and run into snags with forms or attachments? Edit: Looking at Best Wearable Breast Pump of 2026 , I still think linked records fit better than a flat sheet, though I worry the phone form lags during a 3 a.m. session. Attachments might get heavy too, so maybe I compress label photos before uploading. 1 post - 1 participant Read full topic",
+    "url": "https://community.nocodb.com/t/how-should-i-track-wearable-breast-pump-usage-without-a-spreadsheet-mess/2588",
+    "created_utc": 1796525504,
+    "score": 0,
+    "comments": 0,
+    "author": "benjaminnelson",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 3,
+      "engagement": 0.0,
+      "multiplier": 1.25,
+      "score": 5.62,
+      "money_matched": [],
+      "pain_matched": [
+        "keeping track of",
+        "spreadsheet"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Tracking wearable pump sessions cleanly without a messy spreadsheet.",
+    "pooled_on": "2026-12-07"
+  },
+  {
+    "id": "discourse:community.shopify.com:729682",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How are you handling post-purchase address typos & size swaps before 3PL/ShipStation pulls the order?",
+    "text": "Hi everyone, Working with a mid-sized Shopify store (around 1,000–2,000 orders/month) that keeps getting burned by two post-purchase fulfillment headaches: Customers emailing 10 minutes after checkout with a wrong apartment number or wrong size, right after ShipStation / the 3PL has already pulled the order (leading to $15+ carrier address correction fees or reships). Looking at self-service order editing apps like Cleverific ($59–$119/mo) or Revize ($49+/mo), which feel steep when the store doesn’t want post-purchase upsells or extra payment charges—just a simple 15–30 minute edit window for address fixes and same-price size swaps with an automatic fulfillment hold. For store owners / ops folks handling fulfillment here: How often do wrong addresses or quick size swaps actually hit your support inbox each month, and how are you stopping your warehouse/3PL from grabbing orders too early? Are you paying $49–$119/mo for a full order-editing suite, relying on Shopify Flow fulfillment holds + manual edits, or just eating the occasional reship cost? Appreciate any real-world setups you can share! 10 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-are-you-handling-post-purchase-address-typos-size-swaps-before-3pl-shipstation-pulls-the-order/729682",
+    "created_utc": 1796612699,
+    "score": 10,
+    "comments": 9,
+    "author": "sxhtgxf",
+    "signals": {
+      "combo": false,
+      "money": 4,
+      "cash": 2,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 24.0,
+      "money_matched": [
+        "/mo"
+      ],
+      "pain_matched": [],
+      "cash_matched": [
+        "$15",
+        "$59",
+        "$119",
+        "$49"
+      ],
+      "always": true
+    },
+    "triage_reason": "Managing post-purchase address typos before 3PL pulls orders.",
+    "pooled_on": "2026-12-07"
+  },
+  {
+    "id": "discourse:community.shopify.com:729264",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Renting items out? Shopify's stock count can't tell one date from another",
+    "text": "If you rent things out through a normal product, with a date picker or a “rental date” field on the product page, it’s worth a two minute check. That field is saved as a line item property, which is just a name and value pair on the order. Stock is counted per variant, not per date, so it goes down when the order is placed no matter which dates the customer picked. That leaves two outcomes, depending on how the product is set up. With tracking on and one unit in stock, the first booking sells the item out for every date until you add it back by hand after the return. With tracking off, or set to continue selling when out of stock, nothing stops two customers booking the same item for the same weekend. Open your rental product’s inventory settings and you’ll know which one you have. The closest native workaround is a variant per rental window, say one per weekend, each stocked with the number of units you own, so every window sells out on its own. Products can have up to 2,048 variants now, so a year of weekends fits easily, but it only works for fixed windows. Natively there’s no way to hold a date range the customer chooses, and no way to leave a gap for cleaning between bookings. 3 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/renting-items-out-shopifys-stock-count-cant-tell-one-date-from-another/729264",
+    "created_utc": 1796521251,
+    "score": 16,
+    "comments": 2,
+    "author": "dropfeed",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 2.4,
+      "multiplier": 1.2,
+      "score": 6.48,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand",
+        "workaround"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Handling rental date ranges and cleaning gaps in Shopify stock.",
+    "pooled_on": "2026-12-07"
+  },
+  {
+    "id": "discourse:community.shopify.com:729335",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Pre-orders and made-to-order: 5 ways to tell customers when their batch ships (and where each one breaks)",
+    "text": "If you sell pre-orders or make things to order, “when will mine ship?” is probably your most common email. I spent some time going through what Shopify can and can’t do here, because the answer depends a lot on where the customer is looking. The store-wide fulfillment time (Settings > Shipping and delivery > Estimated delivery dates). Easy, free, shows at checkout and in the order emails. The catch: it’s one number for the whole store, it never shows on the product page, and Shopify’s automatic delivery dates skip app-provided pre-orders completely. A metafield on the product or variant, shown on the product page with a text block. Free, and you can give each product its own date. The catch: you update it by hand every time a batch changes, and per-variant dates need a bit of theme code. A pre-order app. You need one anyway, since Shopify’s pre-order option only works through an app. Some of the bigger ones can now split a pre-order into batches with their own ship dates, but many still only take one date per product, so check before you commit. And pre-orders can’t go through Shop Pay, Apple Pay or Google Pay express checkout. Putting the date on the order itself, so it shows up in the confirmation email. This is the one customers actually go back to. If your pre-order app uses selling plans, the plan name already shows in the confirmation email by default, so putting the date in the plan name is the zero-code option. Otherwise (a tag, note or line item property) you have to edit the notification template, and either way Shopify won’t recalculate anything after checkout if the batch moves. Planning for the date slipping. If you’re late, Shopify’s pre-order rules say you need to give customers a new date and offer a refund. Whether each order is clearly tagged with its batch decides whether that takes you five minutes or an afternoon of digging through orders. If you also run Google Shopping: pre-order items need an availability date in Merchant Center, and the same date has to be on the product page. Curious how others handle this in practice. How are you telling customers when their batch ships right now, and has a date change ever turned into a refund or a pile of “where’s my order” emails? 7 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/pre-orders-and-made-to-order-5-ways-to-tell-customers-when-their-batch-ships-and-where-each-one-breaks/729335",
+    "created_utc": 1796546867,
+    "score": 25,
+    "comments": 6,
+    "author": "Patrick_Lin_0622",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 5.4,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Communicating dynamic pre-order batch shipping dates to customers.",
+    "pooled_on": "2026-12-07"
+  },
+  {
+    "id": "discourse:community.shopify.com:729334",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "What’s your process when Shopify inventory doesn’t match the actual stock?",
+    "text": "I’ve been thinking about how Shopify retailers handle inventory discrepancies during regular stock counts. Sometimes Shopify shows 20 units, but the physical shelf has only 17. The difficult part isn’t just finding the difference—it’s figuring out what caused it. Was it a missed sale, a receiving mistake, a transfer between locations, damaged stock, or simply a counting error? I’m curious how other merchants handle this in their stores: Do you recount the item before making an adjustment? Do you check the product’s inventory history first? Does your team record a reason whenever stock is adjusted? How often do you run cycle counts instead of waiting for a full stocktake? I’d especially like to hear what process works best for stores with multiple staff members or multiple locations. What’s one step in your inventory-checking process that has saved you the most time or prevented mistakes? 6 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/what-s-your-process-when-shopify-inventory-doesn-t-match-the-actual-stock/729334",
+    "created_utc": 1796546859,
+    "score": 12,
+    "comments": 5,
+    "author": "MiMi_apps",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Figuring out the root causes of physical vs Shopify inventory discrepancies.",
+    "pooled_on": "2026-12-07"
+  },
+  {
+    "id": "discourse:discuss.frappe.io:166232",
+    "source": "discourse",
+    "channel": "discuss.frappe.io",
+    "group": "saas",
+    "title": "PAN-Aadhaar linkage and TDS compliance for individuals",
+    "text": "There are several suppliers who are registered as individuals. At the time of onboarding such suppliers, the company needs to verify whether the supplier’s PAN is linked with Aadhaar. If the PAN–Aadhaar linkage is not valid, TDS may be required to be deducted at a higher rate than the normal TDS rate applicable to the nature/category of service provided, as per the prevailing tax regulations. We therefore require a standard ERPNext feature with the following functionality: The Supplier Master should have an option to identify whether the supplier is an Individual. For individual suppliers, ERPNext should capture the PAN and Aadhaar details/status as required for TDS compliance. The system should provide an option to record whether the PAN–Aadhaar linkage is valid/not valid. Based on the recorded status and the applicable TDS category, ERPNext should automatically determine the applicable TDS rate. Where a higher TDS rate is applicable due to non-compliance with PAN–Aadhaar linkage requirements, the system should automatically apply the higher rate while processing the Purchase Invoice/Payment. The TDS calculation should remain linked to the supplier’s TDS category/nature of service and should not require manual rate changes each time. The system should provide an appropriate warning/alert if the required PAN–Aadhaar status is missing or invalid. The objective is to ensure that TDS is calculated correctly at the time of transaction and to reduce the risk of incorrect TDS deduction and statutory non-compliance. We would prefer this functionality to be available as part of standard ERPNext, rather than requiring a custom application or manual intervention.Important: I would phrase the requirement as “PAN–Aadhaar linkage status” rather than asking ERPNext to collect or store the Aadhaar number itself, unless there is a specific compliance need to store it. This is better from a data-privacy perspective. 2 posts - 2 participants Read full topic",
+    "url": "https://discuss.frappe.io/t/pan-aadhaar-linkage-and-tds-compliance-for-individuals/166232",
+    "created_utc": 1796573885,
+    "score": 0,
+    "comments": 1,
+    "author": "sumola",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.4,
+      "multiplier": 1.25,
+      "score": 4.25,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Automating PAN-Aadhaar verification and TDS compliance checks for suppliers.",
+    "pooled_on": "2026-12-07"
+  }
+]

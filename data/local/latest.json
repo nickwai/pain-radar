@@ -1,10 +1,23 @@
 {
-  "fetched_at": 1796665295,
+  "fetched_at": 1796736912,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
   ],
   "posts": [
+    {
+      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/credit-cards.525271/",
+      "source": "rss",
+      "channel": "lawnsite-bizops",
+      "group": "trades",
+      "title": "Credit cards",
+      "text": "Do any of you guys have rewards cards you use when you buy supplies? One’s that are geared for this industry and small businesses? I want to leave a card on file at 2 of my suppliers but i want one that I can get some rewards on.",
+      "url": "https://www.lawnsite.com/threads/credit-cards.525271/",
+      "created_utc": 1796729488,
+      "score": 0,
+      "comments": 0,
+      "author": "FLC2000"
+    },
     {
       "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
       "source": "rss",
@@ -13,7 +26,7 @@
       "title": "Looking Ahead to 2027",
       "text": "This time of year I always start making a list of goals for the upcoming year. Usually, it's a list of things that need fixing, improving, or just getting done. What are some things you're looking to tackle in 2027?",
       "url": "https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
-      "created_utc": 1796659629,
+      "created_utc": 1796729603,
       "score": 0,
       "comments": 0,
       "author": "JFGLN"
@@ -26,7 +39,7 @@
       "title": "What to charge?",
       "text": "Hello all, I relocated from Long Island to Summerville SC and don't really know what the going rate is down here. I know a lot of you will say you charge flat rate by the job, which is what I do, but of course a flat rate is always based on the job taking X hours at Y $/hr. BTW, although my company name is Master Handyman Services Inc, I'm really a master craftsman doing custom work. Up north I was getting$140/hr. Does anyone have suggestions on what to charge down here? Another forum... What to charge?",
       "url": "https://www.contractortalk.com/threads/what-to-charge.465913/",
-      "created_utc": 1796629115,
+      "created_utc": 1796702548,
       "score": 0,
       "comments": 0,
       "author": "ace_3s3s3s"

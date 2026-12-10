@@ -1,0 +1,340 @@
+[
+  {
+    "id": "discourse:community.shopify.dev:40477",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "App Store Ads invoices page really needs an update",
+    "text": "Hey everyone Managing invoices for App Store Ads is pretty painful right now. Every time we hit the $100 threshold, a new invoice gets generated, and it isn’t emailed to us. To actually grab them, we have to log into the Partner Dashboard, click through App distribution → App ads → More actions → Billing , open each invoice one by one, hit Export , and then sit there waiting a few seconds for the download to “prepare.” It’s slow, tedious, and easy to mess up. Worse, downloads just fail sometimes - today I can’t download two of my invoices at all (screenshot below). Could the team please look into a few quality-of-life fixes here? Put a download button directly on the invoices list so we don’t have to click into every single invoice. Make the button download the file directly instead of making us wait for it to “prepare.” Email invoices automatically as attachments (ideally to a separate billing email we can configure). GCP, AWS, and Stripe all do this - it would save us a ton of manual busywork. Expose invoices via the Partner API or Shopify CLI so we can automate pulling them into our accounting systems. Thanks! 3 posts - 2 participants Read full topic",
+    "url": "https://community.shopify.dev/t/app-store-ads-invoices-page-really-needs-an-update/40477",
+    "created_utc": 1796786855,
+    "score": 6,
+    "comments": 2,
+    "author": "Patrick_Jakubik",
+    "signals": {
+      "combo": true,
+      "money": 4,
+      "cash": 1,
+      "pain": 1,
+      "engagement": 1.4,
+      "multiplier": 1.2,
+      "score": 24.48,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [
+        "tedious"
+      ],
+      "cash_matched": [
+        "$100"
+      ]
+    },
+    "triage_reason": "App Store Ads invoices need manual export workflow.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.dev:40486",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "How to retrieve the actual billing period from the Partner Earnings CSV via API?",
+    "text": "Hi everyone, We are currently working on automating our app subscription revenue reconciliation. In the CSV file exported from the Earnings section of the Shopify Partner Dashboard , we can obtain the actual billing period associated with each collected app subscription payment. However, we have not been able to find an API that exposes the same billing period information. We would like to retrieve the following information programmatically: The actual billing period start date The actual billing period end date The corresponding charge or transaction identifier Our goal is to accurately associate each successfully collected subscription payment with its actual historical billing period. Is there an existing API endpoint or GraphQL query that provides the same billing period information available in the Earnings CSV? If this information is not currently exposed through any API, is there a recommended alternative for retrieving it programmatically without manually exporting the CSV file from the Partner Dashboard? Any guidance would be greatly appreciated. Thank you! 1 post - 1 participant Read full topic",
+    "url": "https://community.shopify.dev/t/how-to-retrieve-the-actual-billing-period-from-the-partner-earnings-csv-via-api/40486",
+    "created_utc": 1796788983,
+    "score": 3,
+    "comments": 0,
+    "author": "Sophia",
+    "signals": {
+      "combo": true,
+      "money": 3,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.3,
+      "multiplier": 1.2,
+      "score": 16.56,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Missing API for billing period in Partner Earnings CSV.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730399",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How would you architect a 50% deposit payment system in Shopify?",
+    "text": "I’m exploring an implementation for a made-to-order product worth $2,000, where the merchant wants customers to pay a 50% deposit at checkout and have the remaining 50% collected automatically when the order ships. Business requirements Customer pays 50% ($1,000) at checkout. Remaining 50% ($1,000) is collected automatically when the order ships. Both payments must be associated with the same Shopify order. The merchant needs clear payment tracking and reconciliation. Ideally, this should generate one order and one invoice, rather than creating separate orders. Important integration consideration – PIRO There is also an existing PIRO integration that needs to be considered: PIRO currently pulls only paid, unfulfilled orders . A deposit order would initially appear as Partially paid , so it may not be picked up by the existing integration. Isabelle is checking whether PIRO can accept partially paid orders and apply the second payment to the same job and invoice. PIRO groups order lines using _bundle_id , so the deposit implementation must preserve this property and must not remove or alter _bundle_id . My recommendation I’d initially explore Shopify’s native payment terms and deferred payment capabilities before introducing a third-party deposit app or building a custom payment integration. My preferred architecture would be: Create one Shopify order with a 50% initial payment and the remaining balance due. Keep the order in a partially paid state until the balance is collected. Trigger the balance collection through a controlled fulfillment/shipping workflow, subject to payment authorization and gateway capabilities. Record both transactions against the same Shopify order. Ensure PIRO can process partially paid orders and update the same job and invoice. Preserve _bundle_id across the complete order lifecycle. I’d avoid creating a second order for the remaining balance, as that introduces unnecessary complexity in reconciliation, fulfillment, and PIRO synchronization. Technical questions Can Shopify’s native payment capabilities support this workflow reliably? Can the remaining balance be charged automatically when an order ships? Can both transactions remain associated with the same Shopify order? What is the best way to ensure PIRO processes the partially paid order and updates the same job and invoice? Are there any limitations or risks with this approach on the Shopify Grow plan? I’d be interested in hearing how other Shopify developers and solution architects would approach this, particularly those who have implemented made-to-order or deposit payment workflows. 6 posts - 6 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-would-you-architect-a-50-deposit-payment-system-in-shopify/730399",
+    "created_utc": 1796714253,
+    "score": 13,
+    "comments": 5,
+    "author": "devkishore",
+    "signals": {
+      "combo": false,
+      "money": 4,
+      "cash": 2,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 24.0,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [
+        "$2,000,",
+        "$1,000",
+        "$1,000"
+      ],
+      "always": true
+    },
+    "triage_reason": "Merchants need a automated deposit payment workflow in Shopify.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:731635",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you organize your product research without drowning in tabs and sheets?",
+    "text": "Every time I look into a new product idea, I end up with twenty browser tabs open, supplier quotes in one place, margin math in a spreadsheet, and competitor notes scattered everywhere. How do you guys keep your product research organized from idea to launch? Do you stick to a simple spreadsheet, use specific apps, or follow a set routine? And what is the most annoying or time consuming part of vetting a product that you still have not found an easy fix for? 5 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-organize-your-product-research-without-drowning-in-tabs-and-sheets/731635",
+    "created_utc": 1796831587,
+    "score": 1,
+    "comments": 4,
+    "author": "EnesSaaS",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 1.7,
+      "multiplier": 1.2,
+      "score": 12.84,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants struggle to organize product research across tabs and spreadsheets.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730943",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you handle vet authorization for prescription pet diets?",
+    "text": "Hi everyone, I’d like to hear from stores that sell veterinary diets (Hill’s Prescription Diet, Royal Canin Veterinary Diet, Purina Pro Plan Veterinary Diets) on Shopify. If you sell these diets on your store: How do you get the vet’s authorization? Upload at checkout, an email after the order, a fax or a call to the clinic? Do you hold the order until it’s verified? By hand from the admin, with an app, or not at all? How do you keep track of expiry dates and refills? A spreadsheet, notes on the customer, or nothing? What has gone wrong so far? Orders that shipped without approval, customers who gave up halfway, clinics that never replied? A few things I found while looking into this, in case they help someone just starting: Shopify lets you put a fulfillment on hold manually from the order page. Some stores use that as a simple stopgap while they wait for the vet. Most file upload apps save the document and leave the checking and the tracking to you. Some manufacturers publish an authorized seller policy for their therapeutic diets (Hill’s has one). It’s worth reading before you list their products. Full disclosure: I’m a developer and I’ve built a small app for this that’s in a free beta, which is why I’m asking. No link here and nothing to buy. I mostly want to understand how stores handle it today. I’ll post a summary of the answers in this thread. Thanks, Luciano 4 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-handle-vet-authorization-for-prescription-pet-diets/730943",
+    "created_utc": 1796776665,
+    "score": 11,
+    "comments": 3,
+    "author": "Luciano_Gudino_Kremn",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 4,
+      "engagement": 2.3,
+      "multiplier": 1.2,
+      "score": 9.96,
+      "money_matched": [],
+      "pain_matched": [
+        "by hand",
+        "keep track of",
+        "manually",
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants lack an automated way to handle prescription verifications.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:731066",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Why do A/B tests on upsells always seem to favor the bigger discount?",
+    "text": "I’ve been running split tests on a couple of upsell offers, but seem like looking at conversion rate alone is not ok Whenever I test a 20% off version against a 10% off or a free gift version, the steeper discount gets way more clicks and orders, so on paper it looks like the winner. But when I actually look at the money coming in per view, I’m not sure it’s actually beating the smaller offer. And, with store traffic not being massive, it’s hard to tell when a result is real versus just random noise. How are you guys deciding a true winner on upsell tests without manually calculating revenue per view in a spreadsheet every time? 7 posts - 6 participants Read full topic",
+    "url": "https://community.shopify.com/t/why-do-a-b-tests-on-upsells-always-seem-to-favor-the-bigger-discount/731066",
+    "created_utc": 1796807053,
+    "score": 4,
+    "comments": 6,
+    "author": "jgkid00",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 2.8,
+      "multiplier": 1.2,
+      "score": 6.96,
+      "money_matched": [],
+      "pain_matched": [
+        "manually",
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants need revenue per view analytics for A/B tests.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730819",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you handle order edits after checkout in your Shopify store?",
+    "text": "Hey everyone! I’m curious to know how you manage order changes once a customer has completed checkout. For example: What happens when a customer wants to change their size, colour or product? How do you handle address changes after an order is placed? Do you allow customers to make these changes themselves, or does your support team handle everything manually? I’m interested in hearing how other Shopify merchants manage this, especially when orders are already being processed. What’s your current approach? Have you found a simple way to handle post-purchase order changes? 5 posts - 4 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-handle-order-edits-after-checkout-in-your-shopify-store/730819",
+    "created_utc": 1796736811,
+    "score": 12,
+    "comments": 4,
+    "author": "Hasti1",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 2.8,
+      "multiplier": 1.2,
+      "score": 5.16,
+      "money_matched": [],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants lack a streamlined workflow for post-purchase order edits.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730411",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "How do you sell products by weight on Shopify POS?",
+    "text": "Hi Shopify merchants, I’m curious how stores selling weighed products manage their checkout and inventory on Shopify POS. For example, bulk food stores, candy shops, delis, refill stores, and other retailers often sell products by grams or kilograms. The challenge is keeping checkout fast while calculating the correct price and maintaining accurate inventory. A few things I’d love to learn from other merchants: Do you enter the product weight manually at checkout? Does your weighing scale generate barcode labels with weight or price? How do you handle container or jar tare weight? How do you track inventory for products sold by grams or kilograms? What has worked best for your Shopify POS setup? I’m working on MiMi Sell by Weight & More for POS , a Shopify app designed for weighed products. It supports scale barcode workflows, weight-based pricing, tare deduction, and inventory tracking. If you’re interested, you can check it out here: https://apps.shopify.com/mimi-sell-by-weight-more Would love to hear how other Shopify retailers handle selling by weight and what challenges they still face. 4 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/how-do-you-sell-products-by-weight-on-shopify-pos/730411",
+    "created_utc": 1796718341,
+    "score": 4,
+    "comments": 3,
+    "author": "MiMi_apps",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 1.6,
+      "multiplier": 1.2,
+      "score": 3.72,
+      "money_matched": [],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Retailers selling by weight lack fast POS checkout workflows.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730857",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Shoppers who browse from one country and ship to another: how do you handle them?",
+    "text": "A question for stores that sell in more than one market. Some shoppers browse from one country but ship to another, like expats sending gifts home, travellers, or people on a VPN. Automatic country and currency selection uses the country they browse from, so they see the wrong market and the wrong prices. How do you handle this? Do you let the automatic redirect happen and rely on the country selector, ask with a popup first, or fix it at checkout? Which one gave you the fewest abandoned carts? 11 posts - 9 participants Read full topic",
+    "url": "https://community.shopify.com/t/shoppers-who-browse-from-one-country-and-ship-to-another-how-do-you-handle-them/730857",
+    "created_utc": 1796750931,
+    "score": 17,
+    "comments": 10,
+    "author": "abdullah_afzal",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Stores lack automated handling for cross-border browser shipping mismatches.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:730820",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Improvements for Shopify Collective",
+    "text": "I’ve submitted feedback before on these but thought I would share them here as well. A few ideas that would really help with Shopify Collective: When you get an email that says new products are now available from XYZ company, the link should take you to the actual new products in their own screen Don’t spam us multiple times - set the notification to a digest mode so we don’t get 8 emails back to back when 8 new items are added to a vendor Allow us to directly upload a tax exempt document to our supplier instead of having to email them outside the platform, or better yet, a place for us to post it so our suppliers know not to attempt tax collection on orders Allow us to sort a store’s wares based on date added Show inventory levels on items, or at the very least “Sold Out”, “Out of Stock” or something similar when viewing a suppliers’ inventory. The only other way now is to either mass import items and then delete all the 0 inventory, or click on each item which then resets your selections and which screen you were viewing. 15 posts - 5 participants Read full topic",
+    "url": "https://community.shopify.com/t/improvements-for-shopify-collective/730820",
+    "created_utc": 1796736868,
+    "score": 32,
+    "comments": 14,
+    "author": "Shounteal",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Merchants need improved UI and digest features for Shopify Collective.",
+    "pooled_on": "2026-12-10"
+  },
+  {
+    "id": "discourse:community.shopify.com:731077",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Cart refresh for all theme",
+    "text": "how can we refresh the side cart. how the public app do this, because each theme have its own cart structure so each have its own way to refresh the cart, so how the public app cart refresh work for each theme? i am working on a public app, in that i am adding the feature of adding protection plan. Protection plan is as a product so i have already added and removed the protection product correctly, but the side cart is not being refreshed. So i want such a solution that no matter which theme is being used, cart refresh should work for all theme. 7 posts - 6 participants Read full topic",
+    "url": "https://community.shopify.com/t/cart-refresh-for-all-theme/731077",
+    "created_utc": 1796810094,
+    "score": 3,
+    "comments": 6,
+    "author": "kul99099",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 2.7,
+      "multiplier": 1.2,
+      "score": 3.24,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "App developers need a universal side cart refresh mechanism across themes.",
+    "pooled_on": "2026-12-10"
+  }
+]

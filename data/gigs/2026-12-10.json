@@ -1,0 +1,31 @@
+[
+  {
+    "id": "discourse:community.n8n.io:334857",
+    "source": "discourse",
+    "channel": "community.n8n.io",
+    "group": "automation",
+    "title": "Hiring: Remote n8n Automation Developer – DPDA Growth",
+    "text": "Hiring: Freelance n8n Automation Developer – DPDA Growth Company: DPDA Growth Location: Remote – India Only Engagement Type: Freelance / Project-Based Payment: Per project About DPDA Growth DPDA Growth builds AI-powered automation systems for businesses, helping them manage customer inquiries, lead management, appointment reminders and routine operations. We are looking for an experienced n8n Automation Developer based in India to work with us on a project basis. Responsibilities - Design and build automation workflows using n8n. - Integrate Google Sheets, Gmail, WhatsApp and other business tools. - Work with APIs, webhooks and JSON. - Build lead management and appointment reminder systems. - Test, debug and deploy automation workflows. - Troubleshoot errors and ensure workflows run reliably. Required Skills - Practical experience with n8n. - Good understanding of APIs, webhooks and JSON. - Experience with third-party integrations. - Basic JavaScript knowledge. - Ability to independently build and deliver automation projects. Work Arrangement - Fully remote. - Applicants must be based in India. - Freelance, project-based engagement. - Payment will be agreed upon per project based on scope and complexity. - Potential for ongoing projects based on performance. How to Apply Please share: 1. Your resume or portfolio. 2. Your n8n experience. 3. Examples of automation workflows you have built. 4. Your expected project-based charges. 5. Your availability. Replies are closed - contact the author using email, application form or direct message. Read more here . 1 post - 2 participants Read full topic",
+    "url": "https://community.n8n.io/t/hiring-remote-n8n-automation-developer-dpda-growth/334857",
+    "created_utc": 1796828084,
+    "score": 1,
+    "comments": 0,
+    "author": "DPDA_Growth",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.1,
+      "multiplier": 1.1,
+      "score": 0.11,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "hiring": true,
+      "hiring_matched": "looking for an experienced n8n Automation Developer"
+    },
+    "triage_reason": "Company looking to hire a freelance n8n automation developer.",
+    "pooled_on": "2026-12-10"
+  }
+]

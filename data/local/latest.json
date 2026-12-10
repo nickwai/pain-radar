@@ -1,23 +1,10 @@
 {
-  "fetched_at": 1796897294,
+  "fetched_at": 1796924543,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
   ],
   "posts": [
-    {
-      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/credit-cards.525271/",
-      "source": "rss",
-      "channel": "lawnsite-bizops",
-      "group": "trades",
-      "title": "Credit cards",
-      "text": "Do any of you guys have rewards cards you use when you buy supplies? One’s that are geared for this industry and small businesses? I want to leave a card on file at 2 of my suppliers but i want one that I can get some rewards on.",
-      "url": "https://www.lawnsite.com/threads/credit-cards.525271/",
-      "created_utc": 1796738081,
-      "score": 0,
-      "comments": 0,
-      "author": "FLC2000"
-    },
     {
       "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
       "source": "rss",

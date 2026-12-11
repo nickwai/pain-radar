@@ -1,0 +1,374 @@
+[
+  {
+    "id": "discourse:community.shopify.dev:40477",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "App Store Ads invoices page really needs an update",
+    "text": "Hey everyone Managing invoices for App Store Ads is pretty painful right now. Every time we hit the $100 threshold, a new invoice gets generated, and it isn’t emailed to us. To actually grab them, we have to log into the Partner Dashboard, click through App distribution → App ads → More actions → Billing , open each invoice one by one, hit Export , and then sit there waiting a few seconds for the download to “prepare.” It’s slow, tedious, and easy to mess up. Worse, downloads just fail sometimes - today I can’t download two of my invoices at all (screenshot below). Could the team please look into a few quality-of-life fixes here? Put a download button directly on the invoices list so we don’t have to click into every single invoice. Make the button download the file directly instead of making us wait for it to “prepare.” Email invoices automatically as attachments (ideally to a separate billing email we can configure). GCP, AWS, and Stripe all do this - it would save us a ton of manual busywork. Expose invoices via the Partner API or Shopify CLI so we can automate pulling them into our accounting systems. Thanks! 3 posts - 2 participants Read full topic",
+    "url": "https://community.shopify.dev/t/app-store-ads-invoices-page-really-needs-an-update/40477",
+    "created_utc": 1796786855,
+    "score": 6,
+    "comments": 2,
+    "author": "Patrick_Jakubik",
+    "signals": {
+      "combo": true,
+      "money": 4,
+      "cash": 1,
+      "pain": 1,
+      "engagement": 1.4,
+      "multiplier": 1.2,
+      "score": 24.48,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [
+        "tedious"
+      ],
+      "cash_matched": [
+        "$100"
+      ]
+    },
+    "triage_reason": "App Store Ads invoices lack automated pulls and email delivery.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.dev:40486",
+    "source": "discourse",
+    "channel": "community.shopify.dev",
+    "group": "ecommerce",
+    "title": "How to retrieve the actual billing period from the Partner Earnings CSV via API?",
+    "text": "Hi everyone, We are currently working on automating our app subscription revenue reconciliation. In the CSV file exported from the Earnings section of the Shopify Partner Dashboard , we can obtain the actual billing period associated with each collected app subscription payment. However, we have not been able to find an API that exposes the same billing period information. We would like to retrieve the following information programmatically: The actual billing period start date The actual billing period end date The corresponding charge or transaction identifier Our goal is to accurately associate each successfully collected subscription payment with its actual historical billing period. Is there an existing API endpoint or GraphQL query that provides the same billing period information available in the Earnings CSV? If this information is not currently exposed through any API, is there a recommended alternative for retrieving it programmatically without manually exporting the CSV file from the Partner Dashboard? Any guidance would be greatly appreciated. Thank you! 1 post - 1 participant Read full topic",
+    "url": "https://community.shopify.dev/t/how-to-retrieve-the-actual-billing-period-from-the-partner-earnings-csv-via-api/40486",
+    "created_utc": 1796788983,
+    "score": 3,
+    "comments": 0,
+    "author": "Sophia",
+    "signals": {
+      "combo": true,
+      "money": 3,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.3,
+      "multiplier": 1.2,
+      "score": 16.56,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Merchants need API access to Partner Earnings billing periods.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.n8n.io:334816",
+    "source": "discourse",
+    "channel": "community.n8n.io",
+    "group": "automation",
+    "title": "Shopify orders to QuickBooks Online without duplicates (pattern I use for client syncs)",
+    "text": "A pattern I keep reusing for client order syncs, shared in case it helps someone. The problem: Shopify retries webhooks, so the same order can reach n8n two or three times, and QuickBooks ends up with duplicate invoices. The flow: Webhook node receives the Shopify order. Look up the order ID in a small “processed” table (Postgres, Airtable or a Google Sheet all work). IF it already exists, stop. Otherwise find or create the customer in QuickBooks, then create the invoice. Write the order ID and QuickBooks invoice ID to the processed table. An error workflow sends one alert with the order ID if anything fails, so it can be replayed by hand. The key is step 2 plus step 5: dedupe on the source ID, and record it only after QuickBooks confirms. Happy to answer questions if you are building something similar. 1 post - 1 participant Read full topic",
+    "url": "https://community.n8n.io/t/shopify-orders-to-quickbooks-online-without-duplicates-pattern-i-use-for-client-syncs/334816",
+    "created_utc": 1796827877,
+    "score": 0,
+    "comments": 0,
+    "author": "Ahmed_Khan1",
+    "signals": {
+      "combo": true,
+      "money": 3,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.0,
+      "multiplier": 1.1,
+      "score": 14.85,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [
+        "by hand"
+      ],
+      "cash_matched": []
+    },
+    "triage_reason": "Shopify webhook duplicates cause duplicate QuickBooks invoices.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.coda.io:62303",
+    "source": "discourse",
+    "channel": "community.coda.io",
+    "group": "saas",
+    "title": "Add Currency to SH invoices and receipts",
+    "text": "We purchase a Doc pack and get a monthly invoice/receipt from Superhuman. But nowhere on the receipt does it say the currency the amount was charged in. We’re an international organisation with expense claims in at least five currencies so it would really help. 1 post - 1 participant Read full topic",
+    "url": "https://community.coda.io/t/add-currency-to-sh-invoices-and-receipts/62303",
+    "created_utc": 1796867370,
+    "score": 0,
+    "comments": 0,
+    "author": "Jen_Crothers",
+    "signals": {
+      "combo": false,
+      "money": 2,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.0,
+      "multiplier": 1.25,
+      "score": 7.5,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": []
+    },
+    "triage_reason": "Invoices from Superhuman lack explicit currency codes for international expenses.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.com:732429",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Over $1,000 lost a month in shipping. Shopify shows treaty duty rates that DDP labels can't claim, and merchants aren't told",
+    "text": "Hi all, I’m a Canadian merchant shipping handmade goods to the EU and UK with Shopify Shipping DHL Express DDP labels. I want to warn other merchants about something that has cost me over CA$2,000 in 2 months and expected to cost way more with Black Friday sales, and ask whether anyone else has run into it. What happens In Settings > Taxes and duties, Shopify offers “Reduce rates when preferential treaties allow” . With it on, checkout shows customers the treaty duty rate. For Canadian-made goods going to the EU (CETA) or UK (UK-Canada TCA), that’s usually 0% duty. The duty estimate Shopify quotes me when I buy the DDP label uses that same treaty rate. Weeks later, Shopify bills me “duty/tax adjustments” because customs charged the full non-treaty duty, plus VAT on that duty. Why it happens Shopify Shipping support told me that DHL DDP labels bought through Shopify are paperless. Only the country of origin is sent, and there is no way to add the origin statement (statement on origin) that customs needs before it applies a treaty rate. So the treaty rate shown at checkout can never be claimed on these shipments. What bothers me Shopify offers the treaty setting, shows treaty rates to customers, and quotes treaty-based duty to merchants. Nothing in the setting, the checkout or the label purchase warns that DDP labels can’t actually claim those rates. Frankly, this seems extremely deceptive. Shopify advertises the treaty discount as a feature, builds it into the duty it collects from my customers and quotes to me, and sells me the DDP label. But it doesn’t offer the one thing that makes the discount real, and it doesn’t tell merchants that. To me and my customers, the treaty price looks like a real price. It isn’t, and the difference lands on the merchant weeks later. I only found out after the adjustment bills arrived. On my orders, the adjustments add up to about 4-12% of each order’s value. Germany is the worst because VAT is charged on the added duty. Support’s suggestion was to turn the setting off. But that makes every customer in a treaty country pay 4-12% more, even though the products qualify for the treaty rate. For small businesses competing on price in those markets, that’s a big hit. Getting this answer took weeks of back and forth with support and the real cause only came out now. That has been extremely frustrating, because the adjustments kept arriving the whole time. This keeps costing me money on every EU and UK order. Support’s answer, “just turn it off now”, does nothing for orders I’ve already sold. My Black Friday and Cyber Monday orders to treaty countries all went through at the treaty rate shown at checkout. If the pattern holds, I’ll be billed the difference on every one of them over the next few weeks, potentially up to about CA$5,000 more even if I turn it off now. Support only told me what was going on well after Black Friday, so I had no chance to change anything before my busiest sales period of the year. What I’d like Shopify to do Let DDP labels carry an origin statement, so treaty rates can actually be claimed. Until then, add a clear warning to the treaty setting and the DDP label purchase that treaty rates won’t be applied at the border. Look at crediting merchants who were billed adjustments because of a setting that was offered without that warning. Questions for other merchants If you ship DDP to the EU or UK with the treaty setting on, check your bills for “duty/tax adjustments” weeks after shipping. Are you seeing the same thing? Has anyone found a way to get an origin statement onto Shopify DDP shipments, or a carrier setup that claims treaty rates properly with DDP? If this affects you too, please reply or like the post so Shopify can see how many merchants are affected. 9 posts - 3 participants Read full topic",
+    "url": "https://community.shopify.com/t/over-1-000-lost-a-month-in-shipping-shopify-shows-treaty-duty-rates-that-ddp-labels-cant-claim-and-merchants-arent-told/732429",
+    "created_utc": 1796923277,
+    "score": 0,
+    "comments": 8,
+    "author": "Nemy",
+    "signals": {
+      "combo": true,
+      "money": 4,
+      "cash": 2,
+      "pain": 1,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 29.4,
+      "money_matched": [
+        "cost me",
+        "quote"
+      ],
+      "pain_matched": [
+        "frustrating"
+      ],
+      "cash_matched": [
+        "$1,000",
+        "$2,000",
+        "$5,000"
+      ],
+      "always": true
+    },
+    "triage_reason": "Shopify DDP labels cannot claim preferential treaty duty rates.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.com:731814",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "B2B sellers on net terms: how do you chase late payments?",
+    "text": "If you sell wholesale on Net 30/60, how do you keep track of who owes you and remind them? Spreadsheet, Shopify’s built-in reminders, an app? What’s the most annoying part? Trying to understand how people handle this. 11 posts - 9 participants Read full topic",
+    "url": "https://community.shopify.com/t/b2b-sellers-on-net-terms-how-do-you-chase-late-payments/731814",
+    "created_utc": 1796882059,
+    "score": 8,
+    "comments": 10,
+    "author": "alv",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 7.2,
+      "money_matched": [],
+      "pain_matched": [
+        "keep track of",
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "B2B merchants lack automated workflows for tracking and chasing late net-terms payments.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.com:731559",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Excluding Draft and ₹0 Orders from Meta Conversions API",
+    "text": "Is there a way to prevent Shopify’s native Facebook & Instagram integration from sending Purchase events for draft orders, manually created orders, and ₹0 orders to Meta via CAPI? We want to continue using Shopify’s native integration without third-party tracking apps. Can exclusions be configured based on order source, sales channel, tags, or order value? Any workarounds would be appreciated. 7 posts - 5 participants Read full topic",
+    "url": "https://community.shopify.com/t/excluding-draft-and-0-orders-from-meta-conversions-api/731559",
+    "created_utc": 1796818983,
+    "score": 7,
+    "comments": 6,
+    "author": "Akashsingh004",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 7.2,
+      "money_matched": [],
+      "pain_matched": [
+        "manually",
+        "workaround"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Shopify CAPI lacks native filters to exclude draft and zero-dollar orders.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.com:731066",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Why do A/B tests on upsells always seem to favor the bigger discount?",
+    "text": "I’ve been running split tests on a couple of upsell offers, but seem like looking at conversion rate alone is not ok Whenever I test a 20% off version against a 10% off or a free gift version, the steeper discount gets way more clicks and orders, so on paper it looks like the winner. But when I actually look at the money coming in per view, I’m not sure it’s actually beating the smaller offer. And, with store traffic not being massive, it’s hard to tell when a result is real versus just random noise. How are you guys deciding a true winner on upsell tests without manually calculating revenue per view in a spreadsheet every time? 11 posts - 10 participants Read full topic",
+    "url": "https://community.shopify.com/t/why-do-a-b-tests-on-upsells-always-seem-to-favor-the-bigger-discount/731066",
+    "created_utc": 1796807053,
+    "score": 8,
+    "comments": 10,
+    "author": "jgkid00",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 2,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 7.2,
+      "money_matched": [],
+      "pain_matched": [
+        "manually",
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Upsell A/B testing lacks automated revenue-per-view tracking without manual spreadsheets.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:community.shopify.com:731077",
+    "source": "discourse",
+    "channel": "community.shopify.com",
+    "group": "ecommerce",
+    "title": "Cart refresh for all theme",
+    "text": "how can we refresh the side cart. how the public app do this, because each theme have its own cart structure so each have its own way to refresh the cart, so how the public app cart refresh work for each theme? i am working on a public app, in that i am adding the feature of adding protection plan. Protection plan is as a product so i have already added and removed the protection product correctly, but the side cart is not being refreshed. So i want such a solution that no matter which theme is being used, cart refresh should work for all theme. 11 posts - 8 participants Read full topic",
+    "url": "https://community.shopify.com/t/cart-refresh-for-all-theme/731077",
+    "created_utc": 1796810094,
+    "score": 4,
+    "comments": 10,
+    "author": "kul99099",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 3.0,
+      "multiplier": 1.2,
+      "score": 3.6,
+      "money_matched": [],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Public apps struggle to programmatically refresh side carts across diverse theme structures.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:discuss.frappe.io:166298",
+    "source": "discourse",
+    "channel": "discuss.frappe.io",
+    "group": "saas",
+    "title": "ERPNext + URY setup for a self-service café – need guidance",
+    "text": "Hello everyone, I am planning to implement ERPNext with URY for my self-service café. My requirements are: POS billing with customer receipt printing. Kitchen Order Ticket (KOT) printing. Raw-material purchase entries and supplier management. Ingredient-wise inventory tracking. Recipe/BOM management for each menu item. Automatic deduction of ingredients from inventory whenever a food item is sold. Daily consumption reports and stock reports. I plan to install the software on my own computer and self-host it, without a monthly hosting subscription. Could someone confirm whether URY supports all these requirements in its current version, especially automatic ingredient deduction directly from POS sales? I would also appreciate installation guidance and recommendations for a suitable configuration. Thank you! 2 posts - 2 participants Read full topic",
+    "url": "https://discuss.frappe.io/t/erpnext-ury-setup-for-a-self-service-cafe-need-guidance/166298",
+    "created_utc": 1796902813,
+    "score": 0,
+    "comments": 1,
+    "author": "Adhii",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.4,
+      "multiplier": 1.25,
+      "score": 4.25,
+      "money_matched": [
+        "subscription"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "Café owner needs POS, KOT printing, and BOM inventory integration in ERPNext.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:forum.ninjatrader.com:8219",
+    "source": "discourse",
+    "channel": "forum.ninjatrader.com",
+    "group": "trading",
+    "title": "ATM problem is making profit impossible",
+    "text": "Apologies if this is the wrong category. It does feel right. For the moment, I am entering manually, though systematically, two contracts per trade. My ATM strategy is set to place a wide stop-loss and two profit targets. The stop-loss is fixed, not trailing, and the stop is not set to move to break-even at any time. However, after a trade has a small profit, the stop-loss moves to the entry price, where a tiny reversal triggers it. If the trade never has a profit, the wide stop-loss remains where it was set. So I get fewer wins than are available, many small losses, and the occasional big loss. Can anyone tell me what is going on and how to fix it? Many thanks. Also, why am I Owen_Davies instead of owen5819? Not that it matters, but… 4 posts - 4 participants Read full topic",
+    "url": "https://forum.ninjatrader.com/t/atm-problem-is-making-profit-impossible/8219",
+    "created_utc": 1796862033,
+    "score": 0,
+    "comments": 3,
+    "author": "Owen_Davies",
+    "signals": {
+      "combo": false,
+      "money": 0,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 1.2,
+      "multiplier": 1.15,
+      "score": 3.1,
+      "money_matched": [],
+      "pain_matched": [
+        "manually"
+      ],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "NinjaTrader ATM strategy stop-loss incorrectly moves to entry price prematurely.",
+    "pooled_on": "2026-12-11"
+  },
+  {
+    "id": "discourse:discuss.frappe.io:166291",
+    "source": "discourse",
+    "channel": "discuss.frappe.io",
+    "group": "saas",
+    "title": "How to define a group head (team head) in Sales Person who also creates sales orders?",
+    "text": "Example sales structure: North Team └── EMP1 (head of North, also sells) ├── Team ABC │ ├── EMP2 │ └── EMP3 └── Team XYZ ├── EMP4 └── EMP5 Requirements: EMP1 creates Sales Orders and Sales Invoices himself, so EMP1 must be selectable in the Sales Team table. EMP1 sees the records of everyone under him (ABC and XYZ). His reports and targets include them. EMP2 and EMP3 see only their own records. Approvals go up the chain: EMP2 → team lead → EMP1. What I tried: I set EMP1 as a group node (Is Group on) with his Employee linked, so the tree gives him his team. Then ERPNext rejects him on an order with “Sales Person EMP1 is a group” (v16.55.0 and later, and v15.125.0 and later), and the dropdown hides him. ERPNext allows only one Sales Person per Employee, so I can’t make a second “EMP1 - Direct” leaf with the same Employee. If I move the Employee to the leaf, the group no longer has an Employee, so anything that finds the head from the Employee link (approvals, permissions) stops working. Questions: What is the supported way to make a head who is both a group (owns a team) and a seller? If the answer is a separate leaf, how do you keep permissions and approvals following the head’s team? Is there a plan to allow a group Sales Person that has an Employee linked on transactions? Version: ERPNext v16.60.0. 1 post - 1 participant Read full topic",
+    "url": "https://discuss.frappe.io/t/how-to-define-a-group-head-team-head-in-sales-person-who-also-creates-sales-orders/166291",
+    "created_utc": 1796886615,
+    "score": 0,
+    "comments": 0,
+    "author": "Nikunj_k",
+    "signals": {
+      "combo": false,
+      "money": 1,
+      "cash": 0,
+      "pain": 0,
+      "engagement": 0.0,
+      "multiplier": 1.25,
+      "score": 3.75,
+      "money_matched": [
+        "invoice"
+      ],
+      "pain_matched": [],
+      "cash_matched": [],
+      "always": true
+    },
+    "triage_reason": "ERPNext user needs team head sales person hierarchy and approval routing.",
+    "pooled_on": "2026-12-11"
+  }
+]

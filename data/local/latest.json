@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1796924543,
+  "fetched_at": 1796987356,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
@@ -13,23 +13,10 @@
       "title": "Looking Ahead to 2027",
       "text": "This time of year I always start making a list of goals for the upcoming year. Usually, it's a list of things that need fixing, improving, or just getting done. What are some things you're looking to tackle in 2027?",
       "url": "https://www.lawnsite.com/threads/looking-ahead-to-2027.525259/",
-      "created_utc": 1796871550,
+      "created_utc": 1796939689,
       "score": 0,
       "comments": 0,
       "author": "JFGLN"
-    },
-    {
-      "id": "rss:contractortalk-biz:https://www.contractortalk.com/threads/free-excel-estimating-templates-gc-remodel.464024/",
-      "source": "rss",
-      "channel": "contractortalk-biz",
-      "group": "trades",
-      "title": "Free Excel estimating templates (GC & Remodel)",
-      "text": "Hello everyone, I've seen a few posts with folks discussing Excel estimating where they essentially start from scratch. It's very easy to mess up a formula (bad cell reference usually), so ensuring they're right is key. We use these attached templates for internal testing, they've been put through the wringer so I thought I'd share. Two versions. One's laid out for new-build and GC work, general requirements through final punch. The other's set up for remodels — heavy on demo, protection... Free Excel estimating templates (GC & Remodel)",
-      "url": "https://www.contractortalk.com/threads/free-excel-estimating-templates-gc-remodel.464024/",
-      "created_utc": 1796752685,
-      "score": 0,
-      "comments": 0,
-      "author": "SteveHines_TruFeld"
     }
   ]
 }

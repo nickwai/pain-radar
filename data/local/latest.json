@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797011188,
+  "fetched_at": 1797071554,
   "feeds": [
     "lawnsite-bizops",
     "contractortalk-biz"
@@ -17,6 +17,19 @@
       "score": 0,
       "comments": 0,
       "author": "JFGLN"
+    },
+    {
+      "id": "rss:lawnsite-bizops:https://www.lawnsite.com/threads/how-id-set-a-minimum-price-before-matching-the-guy-down-the-street.525159/",
+      "source": "rss",
+      "channel": "lawnsite-bizops",
+      "group": "trades",
+      "title": "How I'd set a minimum price before matching the guy down the street",
+      "text": "Don't start from \"what the guy down the street charges.\" Start from what the stop actually costs, then set a floor, then check the market. Build a fully loaded cost for each job: on-site labor (wage plus payroll burden), windshield time, mileage, materials, and a slice of weekly overhead (insurance, phone, software, unpaid admin, equipment). The minimum price at your target margin is: Minimum price = Fully loaded cost ÷ (1 − target margin) EXAMPLE only — not a recommended price and not a... How I'd set a minimum price before matching the guy down the street",
+      "url": "https://www.lawnsite.com/threads/how-id-set-a-minimum-price-before-matching-the-guy-down-the-street.525159/",
+      "created_utc": 1797066791,
+      "score": 0,
+      "comments": 0,
+      "author": "GreendayPestReport"
     }
   ]
 }

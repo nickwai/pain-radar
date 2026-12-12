@@ -1,0 +1,35 @@
+[
+  {
+    "id": "discourse:community.n8n.io:335386",
+    "source": "discourse",
+    "channel": "community.n8n.io",
+    "group": "automation",
+    "title": "[HIRING] AI Implementation Specialist — n8n / APIs / AI agents (remote, Poland, part-time)",
+    "text": "**Company:** Perunium.AI (EventAI sp. z o.o. sp. k.), Poland. We build AI digital employees for small and mid-sized companies; each client runs a separate instance on their own server. **Role:** Implement Perunium.AI at clients. Configure mailbox, calendar, documents, spreadsheets and AI workers for the client’s industry; test real scenarios (orders, complaints, quotes, shipment status); train the client’s team on their own data; document the setup for handover. **Requirements:** - Practical AI use: your own prompts and understanding of why they work. - At least one automation tool in daily use — n8n, Make, Zapier or Apps Script — or your own scripts. - Ability to read JSON and work with REST APIs, webhooks, headers, keys and rate limits. - IMAP/SMTP setup and a clear explanation for a non-technical client. - Fluent Polish; technical English reading. - 20–40 h/week, at least 4 h in the 9:00–17:00 CET window. **Nice to have:** n8n workflows with AI agents, RAG, MCP, Google Workspace / Microsoft 365, SaaS implementation or support experience. **We offer:** two-week product training, a test instance from day one, real client implementations with a mentor, remote and flexible work, pay based on an implementation rate plus a retention component (B2B or contract; details in the first call). **Location / time zone:** Remote, Poland (CET/CEST). **Apply:** email peria@eventai.fun with the subject “WDROŻENIOWIEC — Your Name”. Attach a CV (PDF or LinkedIn/GitHub) and answer briefly: (1) AI/automation tools you use, (2) one process you configured — what it did and what went wrong, (3) a JSON/API/webhook example, (4) weekly hours and availability, (5) city/time zone, (6) rate expectations and a project link. Replies are closed - contact the author using email, application form or direct message. Read more here . 1 post - 2 participants Read full topic",
+    "url": "https://community.n8n.io/t/hiring-ai-implementation-specialist-n8n-apis-ai-agents-remote-poland-part-time/335386",
+    "created_utc": 1796987634,
+    "score": 1,
+    "comments": 0,
+    "author": "peria_perunium",
+    "signals": {
+      "combo": true,
+      "money": 1,
+      "cash": 0,
+      "pain": 1,
+      "engagement": 0.1,
+      "multiplier": 1.1,
+      "score": 8.36,
+      "money_matched": [
+        "quote"
+      ],
+      "pain_matched": [
+        "spreadsheet"
+      ],
+      "cash_matched": [],
+      "hiring": true,
+      "hiring_matched": "[HIRING]"
+    },
+    "triage_reason": "Company looking to hire an AI Implementation Specialist part-time.",
+    "pooled_on": "2026-12-12"
+  }
+]
